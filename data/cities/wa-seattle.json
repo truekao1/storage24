@@ -1,0 +1,822 @@
+{
+  "slug": "wa-seattle",
+  "city": "Seattle",
+  "citySlug": "seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "focus": "Seattle: South Lake Union, the Downtown waterfront, Capitol Hill, the Chinatown–International District, SoDo, Interbay, Ballard, north Queen Anne, Wallingford, University Village and West Seattle, plus two CubeSmart sites just south of the city line with Seattle mailing addresses (White Center and Boulevard Park)",
+  "lastUpdated": "2026-11-28",
+  "intro": "These Seattle listings were checked on operator-owned facility pages on November 28, 2026. They cover the ten Public Storage locations on the operator’s Seattle city page and the five CubeSmart facilities on CubeSmart’s Seattle page — two of which (White Center and Des Moines Memorial Dr) sit just south of the city line with Seattle mailing addresses. We copied published access hours and office hours separately. None of these facilities published around-the-clock access hours: the longest tables are 6:00 AM – 10:00 PM daily (9 locations), and five Public Storage pages show a “24/7 Access Available” badge beside a 6:00 AM – 10:00 PM table, so ask the office how that works before counting on a late-night visit. The Downtown waterfront and Chinatown–International District Public Storage sites close at 6:00 PM. Climate control is flagged only where the facility page lists it, and month-to-month only where the page says so; two CubeSmart sites describe their units as heated rather than climate-controlled. This is a starting sample from two operators, not a citywide inventory; Extra Space, Shurgard, independents and the Eastside are not covered yet. We do not cache live unit prices or vacancy; fees shown are as listed on the date checked.",
+  "listings": [
+    {
+      "name": "Public Storage — 700 Fairview Ave N",
+      "category": "storage",
+      "area": "Fairview Ave N near Mercer St and Lake Union, South Lake Union (98109)",
+      "address": "700 Fairview Ave N, Seattle, WA 98109",
+      "phone": "206-455-9629",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/1674.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/1674.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/1674.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 3000 15th Ave W",
+      "category": "storage",
+      "area": "15th Ave W in Interbay, between Queen Anne and Magnolia (98119)",
+      "address": "3000 15th Ave W, Seattle, WA 98119",
+      "phone": "206-438-9529",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/1840.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/1840.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also shows a “24/7 Access Available” badge in its feature list, but the published access table is not 24 hours, so the 24-hour flag is off; ask the office how 24/7 access works here."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/1840.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 2964 SW Avalon Way",
+      "category": "storage",
+      "area": "SW Avalon Way, West Seattle near the West Seattle Bridge (98126)",
+      "address": "2964 SW Avalon Way, Seattle, WA 98126",
+      "phone": "206-395-2993",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/1847.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/1847.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also shows a “24/7 Access Available” badge in its feature list, but the published access table is not 24 hours, so the 24-hour flag is off; ask the office how 24/7 access works here."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/1847.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 1334 Alaskan Way",
+      "category": "storage",
+      "area": "Alaskan Way on the Downtown waterfront (98101)",
+      "address": "1334 Alaskan Way, Seattle, WA 98101",
+      "phone": "206-452-4062",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/2050.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/2050.html",
+      "accessHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "The facility page publishes access hours of Monday 9:30 AM – 6:00 PM; Tuesday 9:30 AM – 6:00 PM; Wednesday 9:30 AM – 6:00 PM; Thursday 9:30 AM – 6:00 PM; Friday 9:30 AM – 6:00 PM; Saturday 9:30 AM – 5:00 PM; Sunday 9:30 AM – 5:00 PM. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/2050.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 1815 12th Ave",
+      "category": "storage",
+      "area": "12th Ave, Capitol Hill / Central District edge (98122)",
+      "address": "1815 12th Ave, Seattle, WA 98122",
+      "phone": "206-438-9532",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/2052.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/2052.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also shows a “24/7 Access Available” badge in its feature list, but the published access table is not 24 hours, so the 24-hour flag is off; ask the office how 24/7 access works here."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/2052.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 2746 NE 45th St, Suite 100",
+      "category": "storage",
+      "area": "NE 45th St near 25th Ave NE, by University Village (98105)",
+      "address": "2746 NE 45th St, Suite 100, Seattle, WA 98105",
+      "phone": "206-707-8508",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/2165.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/2165.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/2165.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 1200 S Dearborn St",
+      "category": "storage",
+      "area": "S Dearborn St near I-5 and I-90, Chinatown–International District (98144)",
+      "address": "1200 S Dearborn St, Seattle, WA 98144",
+      "phone": "206-508-3225",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/2610.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/2610.html",
+      "accessHours": {
+        "monday": "8:00 AM – 6:00 PM",
+        "tuesday": "8:00 AM – 6:00 PM",
+        "wednesday": "8:00 AM – 6:00 PM",
+        "thursday": "8:00 AM – 6:00 PM",
+        "friday": "8:00 AM – 6:00 PM",
+        "saturday": "8:00 AM – 6:00 PM",
+        "sunday": "8:00 AM – 6:00 PM",
+        "notes": "The facility page publishes access hours of 8:00 AM – 6:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "8:00 AM – 6:00 PM",
+        "tuesday": "8:00 AM – 6:00 PM",
+        "wednesday": "8:00 AM – 6:00 PM",
+        "thursday": "8:00 AM – 6:00 PM",
+        "friday": "8:00 AM – 6:00 PM",
+        "saturday": "8:00 AM – 6:00 PM",
+        "sunday": "8:00 AM – 6:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "8:00 AM – 6:00 PM",
+        "tuesday": "8:00 AM – 6:00 PM",
+        "wednesday": "8:00 AM – 6:00 PM",
+        "thursday": "8:00 AM – 6:00 PM",
+        "friday": "8:00 AM – 6:00 PM",
+        "saturday": "8:00 AM – 6:00 PM",
+        "sunday": "8:00 AM – 6:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/2610.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 1515 13th Ave",
+      "category": "storage",
+      "area": "13th Ave near E Madison St, Capitol Hill (98122)",
+      "address": "1515 13th Ave, Seattle, WA 98122",
+      "phone": "206-438-9545",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/524.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/524.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also shows a “24/7 Access Available” badge in its feature list, but the published access table is not 24 hours, so the 24-hour flag is off; ask the office how 24/7 access works here."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-control storage; it publishes “All Rentals Month to Month.” Features listed: Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/524.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 1602 15th Ave W",
+      "category": "storage",
+      "area": "15th Ave W in Interbay, below Queen Anne (98119)",
+      "address": "1602 15th Ave W, Seattle, WA 98119",
+      "phone": "206-813-5617",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/5903.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/5903.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/5903.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Public Storage — 3600 Stone Way North",
+      "category": "storage",
+      "area": "Stone Way N, Wallingford / Fremont edge (98103)",
+      "address": "3600 Stone Way North, Seattle, WA 98103",
+      "phone": "206-707-8527",
+      "website": "https://www.publicstorage.com/self-storage-wa-seattle/857.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-wa-seattle/857.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also shows a “24/7 Access Available” badge in its feature list, but the published access table is not 24 hours, so the 24-hour flag is off; ask the office how 24/7 access works here."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-control storage; it publishes “All Rentals Month to Month.” Features listed: Small, Medium & Large Storage Units, Indoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-wa-seattle/857.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "CubeSmart — 1515 NW Leary Way",
+      "category": "storage",
+      "area": "NW Leary Way in Ballard (98107)",
+      "address": "1515 NW Leary Way, Seattle, WA 98107",
+      "phone": "(206) 781-9000",
+      "website": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3532.html",
+      "bookingUrl": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3532.html",
+      "accessHours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM",
+        "notes": "Access hours as published on the CubeSmart facility page. No 24-hour access is published."
+      },
+      "officeHours": {
+        "monday": "9:00 AM – 7:00 PM",
+        "tuesday": "9:00 AM – 7:00 PM",
+        "wednesday": "9:00 AM – 7:00 PM",
+        "thursday": "9:00 AM – 7:00 PM",
+        "friday": "9:00 AM – 7:00 PM",
+        "saturday": "9:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM",
+        "notes": "Office hours as published on the CubeSmart facility page. The phone shown is the facility line listed on the page."
+      },
+      "hours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": true,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Unit list describes units as heated with elevator or first-floor access; the page does not use the words climate-controlled for this facility’s units, so that flag is off. Amenities listed: month-to-month leases, deliveries accepted, free move-in truck, packing supplies.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3532.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "CubeSmart — 1300 W Nickerson St",
+      "category": "storage",
+      "area": "W Nickerson St along the Ship Canal, north Queen Anne (98119)",
+      "address": "1300 W Nickerson St, Seattle, WA 98119",
+      "phone": "(206) 285-5800",
+      "website": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3533.html",
+      "bookingUrl": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3533.html",
+      "accessHours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM",
+        "notes": "Access hours as published on the CubeSmart facility page. No 24-hour access is published."
+      },
+      "officeHours": {
+        "monday": "9:00 AM – 7:00 PM",
+        "tuesday": "9:00 AM – 7:00 PM",
+        "wednesday": "9:00 AM – 7:00 PM",
+        "thursday": "9:00 AM – 7:00 PM",
+        "friday": "9:00 AM – 7:00 PM",
+        "saturday": "9:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM",
+        "notes": "Office hours as published on the CubeSmart facility page. The phone shown is the facility line listed on the page."
+      },
+      "hours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "9:30 AM – 6:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": true,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Unit list describes units as heated with elevator or first-floor access; the page does not call them climate-controlled, so that flag is off. Amenities listed: RV and boat parking, month-to-month leases, deliveries accepted, free move-in truck, packing supplies.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/3533.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "CubeSmart — 10724 16th Ave SW",
+      "category": "storage",
+      "area": "16th Ave SW in White Center, south of West Seattle (98146)",
+      "address": "10724 16th Ave SW, Seattle, WA 98146",
+      "phone": "(206) 659-9138",
+      "website": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/4769.html",
+      "bookingUrl": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/4769.html",
+      "accessHours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "8:00 AM – 7:00 PM",
+        "notes": "Access hours as published on the CubeSmart facility page. No 24-hour access is published."
+      },
+      "officeHours": {
+        "monday": "9:00 AM – 7:00 PM",
+        "tuesday": "9:00 AM – 7:00 PM",
+        "wednesday": "9:00 AM – 7:00 PM",
+        "thursday": "9:00 AM – 7:00 PM",
+        "friday": "9:00 AM – 7:00 PM",
+        "saturday": "9:00 AM – 7:00 PM",
+        "sunday": "9:00 AM – 7:00 PM",
+        "notes": "Office hours as published on the CubeSmart facility page. The phone shown is the facility line listed on the page."
+      },
+      "hours": {
+        "monday": "8:00 AM – 7:00 PM",
+        "tuesday": "8:00 AM – 7:00 PM",
+        "wednesday": "8:00 AM – 7:00 PM",
+        "thursday": "8:00 AM – 7:00 PM",
+        "friday": "8:00 AM – 7:00 PM",
+        "saturday": "8:00 AM – 7:00 PM",
+        "sunday": "8:00 AM – 7:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": true,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Unit list includes climate-controlled units with first-floor or elevator access. Amenities listed: month-to-month leases, deliveries accepted, handcarts/dollies, packing supplies.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/4769.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "CubeSmart — 2400 1st Ave S",
+      "category": "storage",
+      "area": "1st Ave S in SoDo (98134)",
+      "address": "2400 1st Ave S, Seattle, WA 98134",
+      "phone": "(844) 709-5728",
+      "website": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5077.html",
+      "bookingUrl": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5077.html",
+      "accessHours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 6:00 PM",
+        "sunday": "6:00 AM – 5:00 PM",
+        "notes": "Access hours as published on the CubeSmart facility page. No 24-hour access is published."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 6:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours as published on the CubeSmart facility page. The phone shown is the number listed for this facility on the page."
+      },
+      "hours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 6:00 PM",
+        "sunday": "6:00 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Unit list includes climate-controlled units with first-floor or elevator access. Amenities listed: month-to-month leases, handcarts/dollies, packing supplies. Deliveries are not listed for this facility. Gate access starts at 6:00 AM, before the office opens, and Sunday is access-only.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5077.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "CubeSmart — 11836 Des Moines Memorial Dr",
+      "category": "storage",
+      "area": "Des Moines Memorial Dr, Boulevard Park area south of the city line (Seattle mailing address) (98168)",
+      "address": "11836 Des Moines Memorial Dr, Seattle, WA 98168",
+      "phone": "(253) 480-4276",
+      "website": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5298.html",
+      "bookingUrl": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5298.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Access hours as published on the CubeSmart facility page. No 24-hour access is published."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "Closed",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "8:30 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours as published on the CubeSmart facility page. The phone shown is the number listed for this facility on the page."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Unit list includes climate-controlled units, mostly with elevator access, and RV parking. Amenities listed: month-to-month leases, resident manager, handcarts/dollies, packing supplies. Deliveries are not listed. Office is closed Wednesday and Sunday, but gate access runs 6:00 AM – 10:00 PM daily.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/washington-self-storage/seattle-self-storage/5298.html"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}
