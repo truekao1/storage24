@@ -1,0 +1,650 @@
+{
+  "slug": "ca-riverside",
+  "city": "Riverside",
+  "citySlug": "riverside",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Riverside, California: Hole Ave, Downtown/N Main St, the Columbia Ave and Iowa Ave corridor near UC Riverside, Mount Baldy Dr, Van Buren Blvd, plus four Rubidoux-area facilities in ZIP 92509 that Public Storage lists with Riverside mailing addresses",
+  "lastUpdated": "2026-11-29",
+  "intro": "These Riverside listings were checked on Public Storage’s own facility pages on November 29, 2026. They cover the eleven locations on Public Storage’s Riverside city page, including four in the Rubidoux area (ZIP 92509) that carry Riverside mailing addresses. Other operators in the Inland Empire were not researched for this first pass, so this is not citywide coverage. Every facility publishes access and office hours of 6:00 AM – 10:00 PM daily, so none is marked as 24-hour access; two show a “24/7 Access Available” badge, which we note on those listings. Two list climate-controlled storage. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 10789 Hole Ave",
+      "category": "storage",
+      "area": "Hole Ave in La Sierra, southwest Riverside (92505)",
+      "address": "10789 Hole Ave, Riverside, CA 92505",
+      "phone": "951-299-9813",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/2230.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/2230.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/2230.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 6379 Mission Blvd",
+      "category": "storage",
+      "area": "Mission Blvd, Rubidoux area (92509, Riverside mailing address)",
+      "address": "6379 Mission Blvd, Riverside, CA 92509",
+      "phone": "951-888-5874",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/283.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/283.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/283.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 2020 Mount Baldy Dr",
+      "category": "storage",
+      "area": "Mount Baldy Dr off Washington St near Alessandro Blvd (92508)",
+      "address": "2020 Mount Baldy Dr, Riverside, CA 92508",
+      "phone": "951-465-8260",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6576.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6576.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6576.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 4909 Felspar St",
+      "category": "storage",
+      "area": "Felspar St, Rubidoux area (92509, Riverside mailing address)",
+      "address": "4909 Felspar St, Riverside, CA 92509",
+      "phone": "951-465-8257",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6577.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6577.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6577.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 8464 Mission Blvd",
+      "category": "storage",
+      "area": "Mission Blvd, Rubidoux area (92509, Riverside mailing address)",
+      "address": "8464 Mission Blvd, Riverside, CA 92509",
+      "phone": "951-465-8245",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6578.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6578.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6578.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 1807 Columbia Ave",
+      "category": "storage",
+      "area": "Columbia Ave, Northside / Hunter Park area (92507)",
+      "address": "1807 Columbia Ave, Riverside, CA 92507",
+      "phone": "951-465-8168",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6645.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6645.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6645.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 1825 Service Court",
+      "category": "storage",
+      "area": "Service Court off Columbia Ave, Hunter Park area (92507)",
+      "address": "1825 Service Court, Riverside, CA 92507",
+      "phone": "951-465-8167",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6646.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6646.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6646.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 395 Iowa Ave",
+      "category": "storage",
+      "area": "Iowa Ave near the University of California, Riverside (92507)",
+      "address": "395 Iowa Ave, Riverside, CA 92507",
+      "phone": "951-465-8119",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6647.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6647.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6647.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 2431 Rubidoux Blvd",
+      "category": "storage",
+      "area": "Rubidoux Blvd, Rubidoux area (92509, Riverside mailing address)",
+      "address": "2431 Rubidoux Blvd, Riverside, CA 92509",
+      "phone": "951-465-8103",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6648.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6648.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6648.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 18671 Van Buren Blvd",
+      "category": "storage",
+      "area": "Van Buren Blvd, Woodcrest area (92508)",
+      "address": "18671 Van Buren Blvd, Riverside, CA 92508",
+      "phone": "951-465-8076",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6649.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6649.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6649.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Public Storage — 749 N Main St",
+      "category": "storage",
+      "area": "N Main St, Downtown / Northside Riverside (92501)",
+      "address": "749 N Main St, Riverside, CA 92501",
+      "phone": "951-534-5994",
+      "website": "https://www.publicstorage.com/self-storage-ca-riverside/6650.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-riverside/6650.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside/6650.html"
+        },
+        {
+          "label": "Public Storage Riverside city page",
+          "url": "https://www.publicstorage.com/self-storage-ca-riverside"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    }
+  ]
+}
