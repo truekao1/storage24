@@ -1,0 +1,1056 @@
+{
+  "slug": "mi-detroit",
+  "city": "Detroit",
+  "citySlug": "detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "focus": "Detroit, Michigan: the one Public Storage facility inside the city (Algonquin St on the east side) plus 17 Public Storage facilities in suburbs that border Detroit — Dearborn, Dearborn Heights, Redford, Southfield, Oak Park, Ferndale, Warren and Eastpointe",
+  "lastUpdated": "2026-11-30",
+  "intro": "These Detroit-area listings were checked on Public Storage’s own facility pages on November 30, 2026. Public Storage lists only one facility inside Detroit city limits, so this first pass also covers its 17 facilities in the suburbs that share a border with the city: Dearborn, Dearborn Heights, Redford, Southfield, Oak Park, Ferndale, Warren and Eastpointe. Other operators were not researched for this first pass, so this is not citywide coverage. Every facility publishes access and office hours of 6:00 AM – 10:00 PM daily, so none is marked as 24-hour access; 9 show a “24/7 Access Available” badge, which we note on those listings. 13 list climate-controlled storage. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 1610 Algonquin St",
+      "category": "storage",
+      "area": "Algonquin St, east side Detroit (48215)",
+      "address": "1610 Algonquin St, Detroit, MI 48215",
+      "phone": "313-763-0659",
+      "website": "https://www.publicstorage.com/self-storage-mi-detroit/6451.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-detroit/6451.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-detroit/6451.html"
+        },
+        {
+          "label": "Public Storage Detroit city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-detroit"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24920 Trowbridge St, Dearborn",
+      "category": "storage",
+      "area": "Trowbridge St, Dearborn (48124)",
+      "address": "24920 Trowbridge St, Dearborn, MI 48124",
+      "phone": "313-451-7630",
+      "website": "https://www.publicstorage.com/self-storage-mi-dearborn/2134.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-dearborn/2134.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn/2134.html"
+        },
+        {
+          "label": "Public Storage Dearborn city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 23954 Kean St, Dearborn",
+      "category": "storage",
+      "area": "Kean St, Dearborn (48124)",
+      "address": "23954 Kean St, Dearborn, MI 48124",
+      "phone": "313-818-1585",
+      "website": "https://www.publicstorage.com/self-storage-mi-dearborn/7173.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-dearborn/7173.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn/7173.html"
+        },
+        {
+          "label": "Public Storage Dearborn city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24579 Ann Arbor Trl, Dearborn Heights",
+      "category": "storage",
+      "area": "Ann Arbor Trl, Dearborn Heights (48127)",
+      "address": "24579 Ann Arbor Trl, Dearborn Heights, MI 48127",
+      "phone": "313-818-1526",
+      "website": "https://www.publicstorage.com/self-storage-mi-dearborn-heights/7174.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-dearborn-heights/7174.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn-heights/7174.html"
+        },
+        {
+          "label": "Public Storage Dearborn Heights city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-dearborn-heights"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 181 W Marshall St, Ferndale",
+      "category": "storage",
+      "area": "W Marshall St, Ferndale (48220)",
+      "address": "181 W Marshall St, Ferndale, MI 48220",
+      "phone": "248-929-5884",
+      "website": "https://www.publicstorage.com/self-storage-mi-ferndale/7178.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-ferndale/7178.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-ferndale/7178.html"
+        },
+        {
+          "label": "Public Storage Ferndale city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-ferndale"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24000 Telegraph Road, Southfield",
+      "category": "storage",
+      "area": "Telegraph Road, Southfield (48033)",
+      "address": "24000 Telegraph Road, Southfield, MI 48033",
+      "phone": "248-469-0118",
+      "website": "https://www.publicstorage.com/self-storage-mi-southfield/1389.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-southfield/1389.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield/1389.html"
+        },
+        {
+          "label": "Public Storage Southfield city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 19350 W 8 Mile Rd, Southfield",
+      "category": "storage",
+      "area": "W 8 Mile Rd, Southfield (48075)",
+      "address": "19350 W 8 Mile Rd, Southfield, MI 48075",
+      "phone": "248-469-0122",
+      "website": "https://www.publicstorage.com/self-storage-mi-southfield/1888.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-southfield/1888.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield/1888.html"
+        },
+        {
+          "label": "Public Storage Southfield city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24200 Telegraph Road, Southfield",
+      "category": "storage",
+      "area": "Telegraph Road, Southfield (48033)",
+      "address": "24200 Telegraph Road, Southfield, MI 48033",
+      "phone": "248-469-0083",
+      "website": "https://www.publicstorage.com/self-storage-mi-southfield/2132.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-southfield/2132.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield/2132.html"
+        },
+        {
+          "label": "Public Storage Southfield city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 20945 Link Rd, Southfield",
+      "category": "storage",
+      "area": "Link Rd, Southfield (48033)",
+      "address": "20945 Link Rd, Southfield, MI 48033",
+      "phone": "248-929-5883",
+      "website": "https://www.publicstorage.com/self-storage-mi-southfield/7185.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-southfield/7185.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield/7185.html"
+        },
+        {
+          "label": "Public Storage Southfield city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-southfield"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 20950 Greenfield Road, Oak Park",
+      "category": "storage",
+      "area": "Greenfield Road, Oak Park (48237)",
+      "address": "20950 Greenfield Road, Oak Park, MI 48237",
+      "phone": "248-397-5351",
+      "website": "https://www.publicstorage.com/self-storage-mi-oak-park/1187.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-oak-park/1187.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-oak-park/1187.html"
+        },
+        {
+          "label": "Public Storage Oak Park city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-oak-park"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 20700 Greenfield Road, Oak Park",
+      "category": "storage",
+      "area": "Greenfield Road, Oak Park (48237)",
+      "address": "20700 Greenfield Road, Oak Park, MI 48237",
+      "phone": "248-397-5372",
+      "website": "https://www.publicstorage.com/self-storage-mi-oak-park/1364.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-oak-park/1364.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-oak-park/1364.html"
+        },
+        {
+          "label": "Public Storage Oak Park city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-oak-park"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 14433 Telegraph Rd, Redford",
+      "category": "storage",
+      "area": "Telegraph Rd, Redford (48239)",
+      "address": "14433 Telegraph Rd, Redford, MI 48239",
+      "phone": "313-818-1347",
+      "website": "https://www.publicstorage.com/self-storage-mi-redford/7181.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-redford/7181.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-redford/7181.html"
+        },
+        {
+          "label": "Public Storage Redford city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-redford"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 21500 Gratiot Ave, Eastpointe",
+      "category": "storage",
+      "area": "Gratiot Ave, Eastpointe (48021)",
+      "address": "21500 Gratiot Ave, Eastpointe, MI 48021",
+      "phone": "313-542-0341",
+      "website": "https://www.publicstorage.com/self-storage-mi-eastpointe/6500.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-eastpointe/6500.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-eastpointe/6500.html"
+        },
+        {
+          "label": "Public Storage Eastpointe city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-eastpointe"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 14907 E 8 Mile Rd, Eastpointe",
+      "category": "storage",
+      "area": "E 8 Mile Rd, Eastpointe (48021)",
+      "address": "14907 E 8 Mile Rd, Eastpointe, MI 48021",
+      "phone": "586-842-3941",
+      "website": "https://www.publicstorage.com/self-storage-mi-eastpointe/7175.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-eastpointe/7175.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-eastpointe/7175.html"
+        },
+        {
+          "label": "Public Storage Eastpointe city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-eastpointe"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24305 Mound Road, Warren",
+      "category": "storage",
+      "area": "Mound Road, Warren (48091)",
+      "address": "24305 Mound Road, Warren, MI 48091",
+      "phone": "586-834-7478",
+      "website": "https://www.publicstorage.com/self-storage-mi-warren/1336.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-warren/1336.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren/1336.html"
+        },
+        {
+          "label": "Public Storage Warren city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 24455 Schoenherr Road, Warren",
+      "category": "storage",
+      "area": "Schoenherr Road, Warren (48089)",
+      "address": "24455 Schoenherr Road, Warren, MI 48089",
+      "phone": "586-834-7542",
+      "website": "https://www.publicstorage.com/self-storage-mi-warren/1411.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-warren/1411.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page publishes “All Rentals Month to Month.” Climate-controlled storage is not listed among this facility’s features. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren/1411.html"
+        },
+        {
+          "label": "Public Storage Warren city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 2500 E 10 Mile Road, Warren",
+      "category": "storage",
+      "area": "E 10 Mile Road, Warren (48091)",
+      "address": "2500 E 10 Mile Road, Warren, MI 48091",
+      "phone": "586-834-7511",
+      "website": "https://www.publicstorage.com/self-storage-mi-warren/1765.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-warren/1765.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock gate hours because the access-hours table is 6:00 AM – 10:00 PM. Confirm access with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren/1765.html"
+        },
+        {
+          "label": "Public Storage Warren city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Public Storage — 20979 Groesbeck Hwy, Warren",
+      "category": "storage",
+      "area": "Groesbeck Hwy, Warren (48089)",
+      "address": "20979 Groesbeck Hwy, Warren, MI 48089",
+      "phone": "586-842-3909",
+      "website": "https://www.publicstorage.com/self-storage-mi-warren/7190.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mi-warren/7190.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-11-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren/7190.html"
+        },
+        {
+          "label": "Public Storage Warren city page",
+          "url": "https://www.publicstorage.com/self-storage-mi-warren"
+        }
+      ],
+      "lastChecked": "2026-11-30"
+    }
+  ]
+}
