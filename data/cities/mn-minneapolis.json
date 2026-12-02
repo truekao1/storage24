@@ -1,0 +1,766 @@
+{
+  "slug": "mn-minneapolis",
+  "city": "Minneapolis",
+  "citySlug": "minneapolis",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "focus": "Minneapolis, Minnesota: Public Storage’s six facilities inside the city (south Minneapolis along Hiawatha Ave, the North Loop downtown and North Washington Ave) plus seven Public Storage facilities in bordering suburbs — Richfield, St. Louis Park, Golden Valley and Edina",
+  "lastUpdated": "2026-12-01",
+  "intro": "These Minneapolis-area listings were checked on Public Storage’s own facility pages on December 1, 2026. Public Storage lists six facilities inside Minneapolis — three along Hiawatha Avenue in south Minneapolis, two in the North Loop downtown and one on North Washington Avenue — and this first pass adds its seven facilities in suburbs that border the city: Richfield, St. Louis Park, Golden Valley and Edina. Other operators were not researched for this first pass, so this is not citywide coverage. Most facilities publish access hours of 6:00 AM – 10:00 PM daily; the two downtown North Loop facilities close earlier (6:00 PM weekdays and 5:00 PM weekends, and one opens at 9:30 AM). None is marked as 24-hour access; 6 show a “24/7 Access Available” badge, which we note on those listings. 11 list climate-controlled storage. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 3245 Hiawatha Ave S",
+      "category": "storage",
+      "area": "Hiawatha Ave, south Minneapolis (55406)",
+      "address": "3245 Hiawatha Ave S, Minneapolis, MN 55406",
+      "phone": "612-399-6996",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/1537.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/1537.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/1537.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 424 N 3rd Ave",
+      "category": "storage",
+      "area": "North Loop, downtown Minneapolis (55401)",
+      "address": "424 N 3rd Ave, Minneapolis, MN 55401",
+      "phone": "612-200-0395",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/2494.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/2494.html",
+      "accessHours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 5:00 PM",
+        "sunday": "6:00 AM – 5:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday–Sunday. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 5:00 PM",
+        "sunday": "6:00 AM – 5:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 5:00 PM",
+        "sunday": "6:00 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/2494.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 425 Washington Ave N",
+      "category": "storage",
+      "area": "North Loop, downtown Minneapolis (55401)",
+      "address": "425 Washington Ave N, Minneapolis, MN 55401",
+      "phone": "612-361-3897",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/5241.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/5241.html",
+      "accessHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "The facility page publishes access hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/5241.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 1720 N Washington Ave",
+      "category": "storage",
+      "area": "North Washington Ave, north Minneapolis (55411)",
+      "address": "1720 N Washington Ave, Minneapolis, MN 55411",
+      "phone": "612-453-4544",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/5873.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/5873.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/5873.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 3601 Hiawatha Ave",
+      "category": "storage",
+      "area": "Hiawatha Ave, south Minneapolis (55406)",
+      "address": "3601 Hiawatha Ave, Minneapolis, MN 55406",
+      "phone": "952-698-9643",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/7195.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/7195.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/7195.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 4325 Hiawatha Ave",
+      "category": "storage",
+      "area": "Hiawatha Ave, south Minneapolis (55406)",
+      "address": "4325 Hiawatha Ave, Minneapolis, MN 55406",
+      "phone": "952-698-9638",
+      "website": "https://www.publicstorage.com/self-storage-mn-minneapolis/7196.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-minneapolis/7196.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis/7196.html"
+        },
+        {
+          "label": "Public Storage Minneapolis city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-minneapolis"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 200 W 78th Street, Richfield",
+      "category": "storage",
+      "area": "Richfield, south of Minneapolis (55423)",
+      "address": "200 W 78th Street, Richfield, MN 55423",
+      "phone": "612-412-1956",
+      "website": "https://www.publicstorage.com/self-storage-mn-richfield/1931.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-richfield/1931.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-richfield/1931.html"
+        },
+        {
+          "label": "Public Storage Richfield city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-richfield"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 3200 France Ave S, St. Louis Park",
+      "category": "storage",
+      "area": "St. Louis Park, France Ave near the Minneapolis line (55416)",
+      "address": "3200 France Ave S, St. Louis Park, MN 55416",
+      "phone": "952-236-1997",
+      "website": "https://www.publicstorage.com/self-storage-mn-st-louis-park/2495.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-st-louis-park/2495.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-st-louis-park/2495.html"
+        },
+        {
+          "label": "Public Storage St. Louis Park city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-st-louis-park"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 5605 Cedar Lake Rd S, St. Louis Park",
+      "category": "storage",
+      "area": "St. Louis Park, Cedar Lake Rd (55416)",
+      "address": "5605 Cedar Lake Rd S, St. Louis Park, MN 55416",
+      "phone": "952-698-9631",
+      "website": "https://www.publicstorage.com/self-storage-mn-st-louis-park/7197.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-st-louis-park/7197.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-st-louis-park/7197.html"
+        },
+        {
+          "label": "Public Storage St. Louis Park city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-st-louis-park"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 2300 Winnetka Ave N, Golden Valley",
+      "category": "storage",
+      "area": "Golden Valley, Winnetka Ave N (55427)",
+      "address": "2300 Winnetka Ave N, Golden Valley, MN 55427",
+      "phone": "763-392-4646",
+      "website": "https://www.publicstorage.com/self-storage-mn-golden-valley/1420.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-golden-valley/1420.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-golden-valley/1420.html"
+        },
+        {
+          "label": "Public Storage Golden Valley city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-golden-valley"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 8121 10th Avenue North, Golden Valley",
+      "category": "storage",
+      "area": "Golden Valley, 10th Ave N (55427)",
+      "address": "8121 10th Avenue North, Golden Valley, MN 55427",
+      "phone": "763-251-5108",
+      "website": "https://www.publicstorage.com/self-storage-mn-golden-valley/5648.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-golden-valley/5648.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-golden-valley/5648.html"
+        },
+        {
+          "label": "Public Storage Golden Valley city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-golden-valley"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 4425 West 77th St, Edina",
+      "category": "storage",
+      "area": "Edina, W 77th St (55435)",
+      "address": "4425 West 77th St, Edina, MN 55435",
+      "phone": "952-232-1597",
+      "website": "https://www.publicstorage.com/self-storage-mn-edina/1923.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-edina/1923.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-edina/1923.html"
+        },
+        {
+          "label": "Public Storage Edina city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-edina"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Public Storage — 7225 Bush Lake Rd, Edina",
+      "category": "storage",
+      "area": "Edina, Bush Lake Rd (55439)",
+      "address": "7225 Bush Lake Rd, Edina, MN 55439",
+      "phone": "952-225-5869",
+      "website": "https://www.publicstorage.com/self-storage-mn-edina/5245.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-mn-edina/5245.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "Office hours from the facility page match the access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-mn-edina/5245.html"
+        },
+        {
+          "label": "Public Storage Edina city page",
+          "url": "https://www.publicstorage.com/self-storage-mn-edina"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    }
+  ]
+}
