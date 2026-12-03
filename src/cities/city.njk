@@ -10,11 +10,6 @@ eleventyComputed:
   description: "Verified self-storage facilities in {{ city.city }}, {{ city.state }}{% if city.focus %}, with a {{ city.focus }} focus{% endif %}. Access hours, office hours, climate control, and month-to-month flags are copied from public sources and dated when last checked. We do not cache live unit prices or vacancy."
   ogType: "article"
   extraJs: "/assets/filters.js"
-  breadcrumbs:
-    - name: Home
-      url: /
-    - name: "{{ city.city }}, {{ city.state }}"
-      url: "/{{ city.state | lower }}/{{ city.citySlug }}/"
 ---
 {% set faqs = city.faqs if city.faqs else (city | defaultCityFaqs) %}
 

@@ -273,6 +273,44 @@ if (fs.existsSync(distDir) && built.status === 0) {
   ) {
     fail("night-access guide is missing expected sections (title, access hours, office hours, climate control)");
   }
+  const cityJsonFiles = fs.readdirSync(citiesDir).filter((name) => name.endsWith(".json"));
+  for (const name of cityJsonFiles) {
+    const cityData = JSON.parse(fs.readFileSync(path.join(citiesDir, name), "utf8"));
+    const rel = `${String(cityData.state).toLowerCase()}/${cityData.citySlug}/index.html`;
+    const pagePath = path.join(distDir, rel);
+    if (!fs.existsSync(pagePath)) {
+      fail(`${rel}: city page was not built`);
+      continue;
+    }
+    const html = fs.readFileSync(pagePath, "utf8");
+    const label = `${cityData.city}, ${cityData.state}`;
+    const nav = html.match(/<nav class="breadcrumbs"[\s\S]*?<\/nav>/);
+    if (!nav || !nav[0].includes(label)) {
+      fail(`${rel}: visible breadcrumbs must include "${label}"`);
+    }
+    let foundList = false;
+    for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      let dataLd;
+      try {
+        dataLd = JSON.parse(block[1]);
+      } catch {
+        continue;
+      }
+      if (dataLd && dataLd["@type"] === "BreadcrumbList") {
+        foundList = true;
+        const names = (dataLd.itemListElement || []).map((item) => item.name);
+        const items = (dataLd.itemListElement || []).map((item) => item.item || "");
+        if (!names.includes(label)) {
+          fail(`${rel}: BreadcrumbList JSON-LD must include "${label}"`);
+        }
+        const expectedUrl = `${base}/${String(cityData.state).toLowerCase()}/${cityData.citySlug}/`;
+        if (!items.includes(expectedUrl)) {
+          fail(`${rel}: BreadcrumbList JSON-LD must point at ${expectedUrl}`);
+        }
+      }
+    }
+    if (!foundList) fail(`${rel}: missing BreadcrumbList JSON-LD`);
+  }
   if (prefix && (home.includes(`${prefix}/${prefix.replace(/^\//, "")}`) || cityPage.includes(`${prefix}/${prefix.replace(/^\//, "")}`))) {
     fail("built HTML doubled the path prefix");
   }
