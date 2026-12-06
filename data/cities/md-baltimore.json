@@ -1,0 +1,592 @@
+{
+ "slug": "md-baltimore",
+ "city": "Baltimore",
+ "citySlug": "baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "focus": "Baltimore, Maryland: the ten Baltimore city Public Storage facilities on Public Storage’s Baltimore page — downtown, south, southeast, central, northwest, north and northeast Baltimore",
+ "lastUpdated": "2026-12-05",
+ "intro": "These Baltimore listings were checked on Public Storage’s own facility pages on December 5, 2026. This first pass covers the 10 Baltimore city facilities Public Storage lists on its Baltimore page — downtown on Hillen Street, in south Baltimore on Russell, Ridgely and West Patapsco, in southeast Baltimore on South Haven Street, in Charles Village, Woodberry and northwest Baltimore, and on York Road and Shannon Drive in north and northeast Baltimore. Other operators and the surrounding counties (Baltimore County, Anne Arundel, Howard and the rest of the metro) were not researched for this first pass, so this is not metro-wide coverage. 8 facilities publish access hours of 6:00 AM – 10:00 PM daily (at 3600 Clipper Mill Rd the office keeps shorter hours); 842 Hillen St (7:00 AM – 6:00 PM weekdays, 7:00 AM – 5:00 PM weekends) and 2600 N Charles St (9:30 AM – 6:00 PM weekdays, 9:30 AM – 5:00 PM weekends) publish shorter access windows. None is marked as 24-hour access; 5 show a “24/7 Access Available” badge, which we note on those listings. 6 list climate-controlled storage. Every facility page says all rentals are month to month. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 1000 W Patapsco Ave",
+   "category": "storage",
+   "area": "W Patapsco Ave, south Baltimore near Brooklyn / Lakeland (21230)",
+   "address": "1000 W Patapsco Ave, Baltimore, MD 21230",
+   "phone": "443-687-7213",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/1203",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/1203",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/1203"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 1415 Russell St",
+   "category": "storage",
+   "area": "Russell St, south Baltimore near the stadiums (21230)",
+   "address": "1415 Russell St, Baltimore, MD 21230",
+   "phone": "443-687-7181",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/1387",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/1387",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/1387"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 1541 Ridgely St",
+   "category": "storage",
+   "area": "Ridgely St, south Baltimore near Carroll Park (21230)",
+   "address": "1541 Ridgely St, Baltimore, MD 21230",
+   "phone": "410-695-4087",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/5741",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/5741",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/5741"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 234 S Haven St",
+   "category": "storage",
+   "area": "S Haven St, southeast Baltimore near Highlandtown / Canton (21224)",
+   "address": "234 S Haven St, Baltimore, MD 21224",
+   "phone": "443-420-7840",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/6306",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/6306",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/6306"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 3006 Druid Park Dr",
+   "category": "storage",
+   "area": "Druid Park Dr, northwest Baltimore (21215)",
+   "address": "3006 Druid Park Dr, Baltimore, MD 21215",
+   "phone": "410-970-4852",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/5505",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/5505",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/5505"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 3600 Clipper Mill Rd",
+   "category": "storage",
+   "area": "Clipper Mill Rd, Woodberry / Hampden (21211)",
+   "address": "3600 Clipper Mill Rd, Baltimore, MD 21211",
+   "phone": "443-305-7719",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/6191",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/6191",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes office hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday, shorter than the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/6191"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 4215 Shannon Dr",
+   "category": "storage",
+   "area": "Shannon Dr, northeast Baltimore near Belair-Edison (21213)",
+   "address": "4215 Shannon Dr, Baltimore, MD 21213",
+   "phone": "443-687-7189",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/1276",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/1276",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/1276"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 4343 York Rd",
+   "category": "storage",
+   "area": "York Rd, north Baltimore near Govans (21212)",
+   "address": "4343 York Rd, Baltimore, MD 21212",
+   "phone": "443-438-1629",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/1173",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/1173",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/1173"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 2600 N Charles St",
+   "category": "storage",
+   "area": "N Charles St, Charles Village / Remington (21218)",
+   "address": "2600 N Charles St, Baltimore, MD 21218",
+   "phone": "410-709-1682",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/5514",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/5514",
+   "accessHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes access hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and publishes “All Rentals Month to Month.” Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/5514"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Public Storage — 842 Hillen St",
+   "category": "storage",
+   "area": "Hillen St, downtown / Jonestown edge (21202)",
+   "address": "842 Hillen St, Baltimore, MD 21202",
+   "phone": "443-687-7160",
+   "website": "https://www.publicstorage.com/self-storage-md-baltimore/1378",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-md-baltimore/1378",
+   "accessHours": {
+    "monday": "7:00 AM – 6:00 PM",
+    "tuesday": "7:00 AM – 6:00 PM",
+    "wednesday": "7:00 AM – 6:00 PM",
+    "thursday": "7:00 AM – 6:00 PM",
+    "friday": "7:00 AM – 6:00 PM",
+    "saturday": "7:00 AM – 5:00 PM",
+    "sunday": "7:00 AM – 5:00 PM",
+    "notes": "The facility page publishes access hours of 7:00 AM – 6:00 PM Monday–Friday and 7:00 AM – 5:00 PM Saturday–Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "7:00 AM – 6:00 PM",
+    "tuesday": "7:00 AM – 6:00 PM",
+    "wednesday": "7:00 AM – 6:00 PM",
+    "thursday": "7:00 AM – 6:00 PM",
+    "friday": "7:00 AM – 6:00 PM",
+    "saturday": "7:00 AM – 5:00 PM",
+    "sunday": "7:00 AM – 5:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "7:00 AM – 6:00 PM",
+    "tuesday": "7:00 AM – 6:00 PM",
+    "wednesday": "7:00 AM – 6:00 PM",
+    "thursday": "7:00 AM – 6:00 PM",
+    "friday": "7:00 AM – 6:00 PM",
+    "saturday": "7:00 AM – 5:00 PM",
+    "sunday": "7:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It publishes “All Rentals Month to Month.” Features listed: Small, Medium & Large Storage Units, Indoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore/1378"
+    },
+    {
+     "label": "Public Storage Baltimore city page",
+     "url": "https://www.publicstorage.com/self-storage-md-baltimore"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ]
+}
