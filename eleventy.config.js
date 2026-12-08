@@ -20,6 +20,7 @@ function originAndPrefix(base) {
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy("src/*.txt");
   eleventyConfig.addWatchTarget("data/cities/");
   eleventyConfig.addWatchTarget("src/assets/");
 
