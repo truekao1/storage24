@@ -1,0 +1,1172 @@
+{
+ "slug": "or-portland",
+ "city": "Portland",
+ "citySlug": "portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "focus": "Portland, Oregon: 20 Public Storage facilities across the city — North, Northeast, inner and outer Southeast, Southwest and the west side",
+ "lastUpdated": "2026-12-10",
+ "intro": "These Portland listings were checked on Public Storage’s own facility pages on December 10, 2026. Public Storage’s Portland city page lists more than 30 facilities with a Portland address, plus others in Beaverton, Milwaukie, Tigard and nearby suburbs; this first pass covers 20 Portland-address facilities chosen to spread across the city — North Portland (N Lombard St in St. Johns, N Gantenbein Ave), Northeast (NE Sandy Blvd, NE 71st Ave, NE Columbia Blvd, Gateway, Parkrose, Argay and NE Halsey St), the inner and outer Southeast (SE Morrison St, SE Division Pl, SE 26th Ave, SE 82nd Ave, SE Division St and SE 202nd Ave), Southwest Barbur Blvd, and the west side along SW Canyon Rd and SW Corby Dr. Other Public Storage locations, other operators and the suburbs (Beaverton, Tigard, Lake Oswego, Milwaukie, Gresham, Vancouver WA and the rest of the metro) were not researched for this first pass, so this is not metro-wide coverage. 19 of the 20 facilities publish access hours of 6:00 AM – 10:00 PM daily; 215 SE Morrison St publishes shorter access hours of 9:30 AM – 6:00 PM on weekdays and 9:30 AM – 5:00 PM on weekends. None is marked as 24-hour access; 3 show a “24/7 Access Available” badge, which we note on those listings. 11 list climate-controlled storage. Every facility page says all rentals are month to month. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 11995 SW Corby Drive",
+   "category": "storage",
+   "area": "SW Corby Dr, west of Portland near Cedar Hills / West Slope (97225)",
+   "address": "11995 SW Corby Drive, Portland, OR 97225",
+   "phone": "503-563-4794",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/131",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/131",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/131"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 1202 SE 82nd Ave",
+   "category": "storage",
+   "area": "SE 82nd Ave, Montavilla (97216)",
+   "address": "1202 SE 82nd Ave, Portland, OR 97216",
+   "phone": "503-388-4762",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/1893",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/1893",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/1893"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 12107 NE Erin Way",
+   "category": "storage",
+   "area": "NE Erin Way, Parkrose near the airport (97220)",
+   "address": "12107 NE Erin Way, Portland, OR 97220",
+   "phone": "971-361-2804",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/7521",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/7521",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/7521"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 12323 SE Division St",
+   "category": "storage",
+   "area": "SE Division St, east Portland near SE 122nd (97236)",
+   "address": "12323 SE Division St, Portland, OR 97236",
+   "phone": "503-914-2331",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/6087",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/6087",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/6087"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 13515 NE Prescott Court",
+   "category": "storage",
+   "area": "NE Prescott Ct, Argay (97230)",
+   "address": "13515 NE Prescott Court, Portland, OR 97230",
+   "phone": "503-388-4768",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/198",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/198",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/198"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 1608 NE 92nd Ave",
+   "category": "storage",
+   "area": "NE 92nd Ave, Gateway (97220)",
+   "address": "1608 NE 92nd Ave, Portland, OR 97220",
+   "phone": "503-388-4569",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/476",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/476",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/476"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 1620 NE Sandy Blvd",
+   "category": "storage",
+   "area": "NE Sandy Blvd, Kerns near Lloyd District (97232)",
+   "address": "1620 NE Sandy Blvd, Portland, OR 97232",
+   "phone": "503-388-4154",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/1938",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/1938",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/1938"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 1621 NE 71st Ave",
+   "category": "storage",
+   "area": "NE 71st Ave, Roseway / Rose City Park (97213)",
+   "address": "1621 NE 71st Ave, Portland, OR 97213",
+   "phone": "503-446-4198",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/477",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/477",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/477"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 1921 N Gantenbein Ave",
+   "category": "storage",
+   "area": "N Gantenbein Ave, Eliot near Legacy Emanuel (97227)",
+   "address": "1921 N Gantenbein Ave, Portland, OR 97227",
+   "phone": "503-388-4722",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/74",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/74",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/74"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 19215 NE Halsey St",
+   "category": "storage",
+   "area": "NE Halsey St, Wilkes / east Portland near Fairview (97230)",
+   "address": "19215 NE Halsey St, Portland, OR 97230",
+   "phone": "971-497-8728",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/7661",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/7661",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "Office hours as published on the facility page: 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/7661"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 215 SE Morrison St",
+   "category": "storage",
+   "area": "SE Morrison St, Central Eastside near downtown (97214)",
+   "address": "215 SE Morrison St, Portland, OR 97214",
+   "phone": "971-438-4044",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/7525",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/7525",
+   "accessHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes access hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/7525"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 3260 NE Columbia Blvd",
+   "category": "storage",
+   "area": "NE Columbia Blvd, northeast industrial corridor (97211)",
+   "address": "3260 NE Columbia Blvd, Portland, OR 97211",
+   "phone": "503-868-4690",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/5753",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/5753",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/5753"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 5122 SE 26th Ave",
+   "category": "storage",
+   "area": "SE 26th Ave, Woodstock / Reed area (97202)",
+   "address": "5122 SE 26th Ave, Portland, OR 97202",
+   "phone": "971-438-4059",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/7523",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/7523",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/7523"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 614 SE 202nd Ave",
+   "category": "storage",
+   "area": "SE 202nd Ave, east Portland near Gresham (97233)",
+   "address": "614 SE 202nd Ave, Portland, OR 97233",
+   "phone": "971-438-4038",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/6865",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/6865",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/6865"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 6525 N Lombard Street",
+   "category": "storage",
+   "area": "N Lombard St, St. Johns (97203)",
+   "address": "6525 N Lombard Street, Portland, OR 97203",
+   "phone": "503-715-2681",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/526",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/526",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/526"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 685 SE Division Pl",
+   "category": "storage",
+   "area": "SE Division Pl, Brooklyn / Hosford-Abernethy (97202)",
+   "address": "685 SE Division Pl, Portland, OR 97202",
+   "phone": "503-749-9490",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/5876",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/5876",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/5876"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 8085 SE 82nd Ave",
+   "category": "storage",
+   "area": "SE 82nd Ave, Lents (97266)",
+   "address": "8085 SE 82nd Ave, Portland, OR 97266",
+   "phone": "503-388-3087",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/6088",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/6088",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/6088"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 8437 SW Barbur Blvd",
+   "category": "storage",
+   "area": "SW Barbur Blvd, southwest Portland near Multnomah Village (97219)",
+   "address": "8437 SW Barbur Blvd, Portland, OR 97219",
+   "phone": "503-446-5048",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/1964",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/1964",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/1964"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 9065 SW Canyon Rd",
+   "category": "storage",
+   "area": "SW Canyon Rd, west hills near Sylvan / Raleigh Hills (97225)",
+   "address": "9065 SW Canyon Rd, Portland, OR 97225",
+   "phone": "971-438-3997",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/6866",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/6866",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/6866"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Public Storage — 9912 SE Division St",
+   "category": "storage",
+   "area": "SE Division St, Powellhurst-Gilbert (97266)",
+   "address": "9912 SE Division St, Portland, OR 97266",
+   "phone": "503-928-4045",
+   "website": "https://www.publicstorage.com/self-storage-or-portland/2066",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-or-portland/2066",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-10).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland/2066"
+    },
+    {
+     "label": "Public Storage Portland city page",
+     "url": "https://www.publicstorage.com/self-storage-or-portland"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ]
+}
