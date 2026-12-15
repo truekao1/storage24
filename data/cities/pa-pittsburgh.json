@@ -1,0 +1,638 @@
+{
+ "slug": "pa-pittsburgh",
+ "city": "Pittsburgh",
+ "citySlug": "pittsburgh",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "focus": "Pittsburgh, Pennsylvania: 11 Public Storage and Extra Space Storage facilities — the South Side, the North Side, East Liberty, the South Hills, Parkway West, North Hills and Penn Hills, plus Verona, Cheswick, Wexford and Mars",
+ "lastUpdated": "2026-12-14",
+ "intro": "These Pittsburgh-area listings were checked on the operators’ own facility pages on December 14, 2026, and cover 11 facilities from Public Storage and Extra Space Storage. Public Storage’s Pittsburgh city page lists only four working facilities with a Pittsburgh mailing address — Castle Shannon Boulevard in the South Hills, Cedar Ridge Drive off the Parkway West, Old McKnight Road in the North Hills and Universal Road in Penn Hills — so this page also includes the four nearby Public Storage facilities on the same city page in Verona, Cheswick (Route 910), Wexford and Mars, plus three Extra Space Storage facilities inside the city: East Carson Street in the South Side Flats, Madison Avenue in East Allegheny on the North Side, and Hamilton Avenue in Larimer near East Liberty. Other Extra Space locations, CubeSmart and independent operators were not researched for this first pass, so this is not citywide coverage. All 8 Public Storage facilities and two of the Extra Space facilities publish gate access of 6:00 AM – 10:00 PM daily; the East Carson Street Extra Space keeps a shorter 8:00 AM – 7:00 PM window (10:00 AM – 4:00 PM Sunday). None is marked as 24-hour access; 7 Public Storage pages show a “24/7 Access Available” badge, and the Madison Avenue Extra Space offers 24/7 access as an upgrade by asking the site manager, which we note on those listings. 10 list climate-controlled storage — useful through a Pittsburgh winter. Every Public Storage page says all rentals are month to month, with a one-time $29 admin fee; of the Extra Space pages, only East Carson Street states month-to-month leases. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Extra Space Storage — 1212 Madison Ave",
+   "category": "storage",
+   "area": "Madison Ave, East Allegheny / North Side (15212)",
+   "address": "1212 Madison Ave, Pittsburgh, PA 15212",
+   "phone": "(412) 676-7333",
+   "website": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7390/",
+   "bookingUrl": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7390/",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Published access hours are 6:00 AM–10:00 PM daily. The page also shows a “24/7 Access — With upgrade” badge and says “Extended access hours are standard with 24/7 access available - ask site manager for details,” so we flagged extended access on request rather than 24-hour access."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the facility page (rental and support line 6:00 AM–10:00 PM daily). Phone shown is the facility number in the page’s company details; the page lists (412) 676-7330 as the current-customer line."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": false,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": true
+   },
+   "visitNotes": "The facility page lists climate-controlled units with elevator and first-floor access, drive-up units, a covered loading bay and moving carts. We did not find a month-to-month or deliveries statement on this facility’s page, so those flags are off.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Extra Space Storage facility page",
+     "url": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7390/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Extra Space Storage — 6400 Hamilton Ave",
+   "category": "storage",
+   "area": "Hamilton Ave at E Liberty Blvd, Larimer / East Liberty (15206)",
+   "address": "6400 Hamilton Ave, Pittsburgh, PA 15206",
+   "phone": "(412) 567-7050",
+   "website": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7567/",
+   "bookingUrl": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7567/",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Published access hours are 6:00 AM–10:00 PM daily."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the facility page. Phone shown is the facility number in the page’s company details; the page lists (412) 752-7000 as the current-customer line."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": false,
+    "deliveriesAccepted": true,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-controlled indoor units with elevator and first-floor access, a loading dock, a covered loading bay, and deliveries accepted. We did not find a month-to-month statement on this facility’s page, so that flag is off.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Extra Space Storage facility page",
+     "url": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/7567/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Extra Space Storage — 700 E Carson St",
+   "category": "storage",
+   "area": "E Carson St, South Side Flats (15203)",
+   "address": "700 E Carson St, Pittsburgh, PA 15203",
+   "phone": "(412) 502-5093",
+   "website": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/1000001417/",
+   "bookingUrl": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/1000001417/",
+   "accessHours": {
+    "monday": "8:00 AM – 7:00 PM",
+    "tuesday": "8:00 AM – 7:00 PM",
+    "wednesday": "8:00 AM – 7:00 PM",
+    "thursday": "8:00 AM – 7:00 PM",
+    "friday": "8:00 AM – 7:00 PM",
+    "saturday": "8:00 AM – 7:00 PM",
+    "sunday": "10:00 AM – 4:00 PM",
+    "notes": "Published access hours are 8:00 AM–7:00 PM Monday–Saturday and 10:00 AM–4:00 PM Sunday — shorter than most facilities on this page."
+   },
+   "officeHours": {
+    "monday": "8:00 AM – 7:00 PM",
+    "tuesday": "8:00 AM – 7:00 PM",
+    "wednesday": "8:00 AM – 7:00 PM",
+    "thursday": "8:00 AM – 7:00 PM",
+    "friday": "8:00 AM – 7:00 PM",
+    "saturday": "8:00 AM – 7:00 PM",
+    "sunday": "10:00 AM – 4:00 PM",
+    "notes": "Office and rental/support hours on the facility page match the access hours. Phone shown is the facility number in the page’s company details; the page lists (412) 440-5534 as the current-customer line."
+   },
+   "hours": {
+    "monday": "8:00 AM – 7:00 PM",
+    "tuesday": "8:00 AM – 7:00 PM",
+    "wednesday": "8:00 AM – 7:00 PM",
+    "thursday": "8:00 AM – 7:00 PM",
+    "friday": "8:00 AM – 7:00 PM",
+    "saturday": "8:00 AM – 7:00 PM",
+    "sunday": "10:00 AM – 4:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": true,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-controlled, elevator-access and drive-up units plus enclosed vehicle storage, says leases are month to month, and lists deliveries accepted, a covered loading bay and room for trucks larger than 20 feet.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Extra Space Storage facility page",
+     "url": "https://www.extraspace.com/storage/facilities/us/pennsylvania/pittsburgh/1000001417/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 10 Allegheny River Blvd",
+   "category": "storage",
+   "area": "Allegheny River Blvd, Verona (15147)",
+   "address": "10 Allegheny River Blvd, Verona, PA 15147",
+   "phone": "412-944-2935",
+   "website": "https://www.publicstorage.com/self-storage-pa-verona/6899",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-verona/6899",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-verona/6899"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 100 Cedar Ridge Dr",
+   "category": "storage",
+   "area": "Cedar Ridge Dr, Green Tree / Parkway West area (15205)",
+   "address": "100 Cedar Ridge Dr, Pittsburgh, PA 15205",
+   "phone": "215-642-8773",
+   "website": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5463",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5463",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5463"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 1134 Universal Rd",
+   "category": "storage",
+   "area": "Universal Rd, Penn Hills (15235)",
+   "address": "1134 Universal Rd, Pittsburgh, PA 15235",
+   "phone": "412-944-2934",
+   "website": "https://www.publicstorage.com/self-storage-pa-pittsburgh/7538",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-pittsburgh/7538",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh/7538"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 1170 Mars Evans City Rd",
+   "category": "storage",
+   "area": "Mars Evans City Rd, Mars / Cranberry area (16046)",
+   "address": "1170 Mars Evans City Rd, Mars, PA 16046",
+   "phone": "412-635-6853",
+   "website": "https://www.publicstorage.com/self-storage-pa-mars/6349",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-mars/6349",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-mars/6349"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 500 American Way",
+   "category": "storage",
+   "area": "American Way, Wexford (15090)",
+   "address": "500 American Way, Wexford, PA 15090",
+   "phone": "412-347-8259",
+   "website": "https://www.publicstorage.com/self-storage-pa-wexford/5497",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-wexford/5497",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-wexford/5497"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 512 Castle Shannon Blvd",
+   "category": "storage",
+   "area": "Castle Shannon Blvd, South Hills (15234)",
+   "address": "512 Castle Shannon Blvd, Pittsburgh, PA 15234",
+   "phone": "215-642-0402",
+   "website": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5462",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5462",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5462"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 7204 Old McKnight Rd",
+   "category": "storage",
+   "area": "Old McKnight Rd, North Hills (15237)",
+   "address": "7204 Old McKnight Rd, Pittsburgh, PA 15237",
+   "phone": "215-944-5994",
+   "website": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5464",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5464",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh/5464"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Public Storage — 805 Route 910",
+   "category": "storage",
+   "area": "Route 910, Cheswick / Harmar area (15024)",
+   "address": "805 Route 910, Cheswick, PA 15024",
+   "phone": "724-330-4715",
+   "website": "https://www.publicstorage.com/self-storage-pa-cheswick/5735",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-pa-cheswick/5735",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-14).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-pa-cheswick/5735"
+    },
+    {
+     "label": "Public Storage Pittsburgh city page",
+     "url": "https://www.publicstorage.com/self-storage-pa-pittsburgh"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ]
+}
