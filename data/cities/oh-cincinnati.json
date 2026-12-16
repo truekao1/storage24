@@ -1,0 +1,650 @@
+{
+ "slug": "oh-cincinnati",
+ "city": "Cincinnati",
+ "citySlug": "cincinnati",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cincinnati, Ohio: 11 Public Storage facilities — Oakley, the east side, Western Hills, the west side, College Hill and the north side, plus Fort Wright, Kentucky",
+ "lastUpdated": "2026-12-15",
+ "intro": "These Cincinnati-area listings were checked on Public Storage’s own facility pages on December 15, 2026, and cover 11 facilities: the ten working facilities with a Cincinnati mailing address on Public Storage’s Cincinnati city page — two in Oakley (Disney St and Marburg Ave), Madison Rd and Red Bank Rd on the east side, Moellering Ave just west of downtown, Glenway Ave in Western Hills, Westbourne Dr and North Bend Rd on the west side, W North Bend Rd near College Hill and E Galbraith Rd on the north side — plus the Madison Pike facility in Fort Wright, Kentucky, listed on the same city page. CubeSmart, Extra Space Storage and independent operators were not researched for this first pass, so this is not metro-wide coverage. All 11 facilities publish gate access of 6:00 AM – 10:00 PM daily; the Red Bank Rd office keeps shorter hours than the gate. None is marked as 24-hour access; 3 pages show a “24/7 Access Available” badge, which we note on those listings. 10 list climate-controlled storage. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 2201 Moellering Ave",
+   "category": "storage",
+   "area": "Moellering Ave, west of downtown (45214)",
+   "address": "2201 Moellering Ave, Cincinnati, OH 45214",
+   "phone": "513-480-9962",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7206",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7206",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7206"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 2360 E Galbraith Rd",
+   "category": "storage",
+   "area": "E Galbraith Rd, north side (45237)",
+   "address": "2360 E Galbraith Rd, Cincinnati, OH 45237",
+   "phone": "513-480-9956",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7211",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7211",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7211"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 2900 Disney St",
+   "category": "storage",
+   "area": "Disney St, Oakley (45209)",
+   "address": "2900 Disney St, Cincinnati, OH 45209",
+   "phone": "513-964-4080",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/5459",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/5459",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/5459"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 3220 Westbourne Drive",
+   "category": "storage",
+   "area": "Westbourne Dr, west side (45248)",
+   "address": "3220 Westbourne Drive, Cincinnati, OH 45248",
+   "phone": "513-399-5196",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/1353",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/1353",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/1353"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 3350 Madison Pike",
+   "category": "storage",
+   "area": "Madison Pike, Fort Wright, Northern Kentucky (41017)",
+   "address": "3350 Madison Pike, Fort Wright, KY 41017",
+   "phone": "859-251-7447",
+   "website": "https://www.publicstorage.com/self-storage-ky-fort-wright/5793",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ky-fort-wright/5793",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge; we did not treat that as around-the-clock access because the published access hours are a shorter window."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ky-fort-wright/5793"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 3650 Red Bank Rd",
+   "category": "storage",
+   "area": "Red Bank Rd, Red Bank Rd corridor east side (45227)",
+   "address": "3650 Red Bank Rd, Cincinnati, OH 45227",
+   "phone": "513-654-2252",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/6278",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/6278",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "Office hours as published on the facility page: 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/6278"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 4725 Madison Rd",
+   "category": "storage",
+   "area": "Madison Rd, Madisonville area (45227)",
+   "address": "4725 Madison Rd, Cincinnati, OH 45227",
+   "phone": "513-480-9958",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7209",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7209",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7209"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 4932 Marburg Ave",
+   "category": "storage",
+   "area": "Marburg Ave, Oakley (45209)",
+   "address": "4932 Marburg Ave, Cincinnati, OH 45209",
+   "phone": "513-480-9965",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7290",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7290",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features. It says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7290"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 5418 N Bend Rd",
+   "category": "storage",
+   "area": "North Bend Rd, Monfort Heights area (45247)",
+   "address": "5418 N Bend Rd, Cincinnati, OH 45247",
+   "phone": "513-480-9954",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7212",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7212",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7212"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 6251 Glenway Ave",
+   "category": "storage",
+   "area": "Glenway Ave, Western Hills (45211)",
+   "address": "6251 Glenway Ave, Cincinnati, OH 45211",
+   "phone": "513-991-7121",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/6531",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/6531",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/6531"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Public Storage — 888 W North Bend Rd",
+   "category": "storage",
+   "area": "W North Bend Rd, College Hill area (45224)",
+   "address": "888 W North Bend Rd, Cincinnati, OH 45224",
+   "phone": "513-480-9957",
+   "website": "https://www.publicstorage.com/self-storage-oh-cincinnati/7210",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-oh-cincinnati/7210",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-15).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati/7210"
+    },
+    {
+     "label": "Public Storage Cincinnati city page",
+     "url": "https://www.publicstorage.com/self-storage-oh-cincinnati"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ]
+}
