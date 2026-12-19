@@ -1,0 +1,592 @@
+{
+ "slug": "in-indianapolis",
+ "city": "Indianapolis",
+ "citySlug": "indianapolis",
+ "state": "IN",
+ "stateName": "Indiana",
+ "focus": "Indianapolis: 10 Public Storage facilities listed on Public Storage’s Indianapolis city page",
+ "lastUpdated": "2026-12-18",
+ "intro": "These Indianapolis listings were checked on Public Storage’s own facility pages on December 18, 2026, and cover the 10 facilities on Public Storage’s Indianapolis city listing: 933 N Illinois St, 4350 S East Street, 551 Stover Ave, 5030 N Keystone Ave, 4305 Lafayette Road, 749 Beachway Dr, 5425 N Tacoma Ave, 2251 N Shadeland Ave, 4005 S Emerson Ave, 3231 N Arlington Ave. Extra Space Storage, CubeSmart, independents, and surrounding suburbs were not researched for this first pass, so this is not metro-wide coverage. Nine facilities publish gate access and office hours of 6:00 AM – 10:00 PM daily; 4350 S East Street publishes 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday–Sunday. None is flagged as 24-hour access; 3 pages display a “24/7 Access Available” badge, which we note on those listings. 5 list climate-controlled storage among their facility features. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 933 N Illinois St",
+   "category": "storage",
+   "area": "933 N Illinois St, Indianapolis (46204)",
+   "address": "933 N Illinois St, Indianapolis, IN 46204",
+   "phone": "317-643-5987",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/1945.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/1945.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter. A marketing paragraph on the same page says access is available from 6:00 AM to 9:00 PM daily, which conflicts with the hours table; the hours table is used here."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/1945.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 4350 S East Street",
+   "category": "storage",
+   "area": "4350 S East Street, Indianapolis (46227)",
+   "address": "4350 S East Street, Indianapolis, IN 46227",
+   "phone": "317-643-5869",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/1240.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/1240.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "The facility page publishes access hours of Monday–Friday 6:00 AM – 6:00 PM; Saturday–Sunday 6:00 AM – 5:00 PM. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/1240.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 551 Stover Ave",
+   "category": "storage",
+   "area": "551 Stover Ave, Indianapolis (46227)",
+   "address": "551 Stover Ave, Indianapolis, IN 46227",
+   "phone": "463-999-8831",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/6797.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/6797.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/6797.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 5030 N Keystone Ave",
+   "category": "storage",
+   "area": "5030 N Keystone Ave, Indianapolis (46205)",
+   "address": "5030 N Keystone Ave, Indianapolis, IN 46205",
+   "phone": "317-707-6112",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/5835.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/5835.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/5835.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 4305 Lafayette Road",
+   "category": "storage",
+   "area": "4305 Lafayette Road, Indianapolis (46254)",
+   "address": "4305 Lafayette Road, Indianapolis, IN 46254",
+   "phone": "317-643-4326",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/1202.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/1202.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/1202.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 749 Beachway Dr",
+   "category": "storage",
+   "area": "749 Beachway Dr, Indianapolis (46224)",
+   "address": "749 Beachway Dr, Indianapolis, IN 46224",
+   "phone": "463-900-2509",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/6031.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/6031.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/6031.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 5425 N Tacoma Ave",
+   "category": "storage",
+   "area": "5425 N Tacoma Ave, Indianapolis (46220)",
+   "address": "5425 N Tacoma Ave, Indianapolis, IN 46220",
+   "phone": "463-999-8837",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/6795.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/6795.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/6795.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 2251 N Shadeland Ave",
+   "category": "storage",
+   "area": "2251 N Shadeland Ave, Indianapolis (46219)",
+   "address": "2251 N Shadeland Ave, Indianapolis, IN 46219",
+   "phone": "463-999-8832",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/6796.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/6796.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/6796.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 4005 S Emerson Ave",
+   "category": "storage",
+   "area": "4005 S Emerson Ave, Indianapolis (46203)",
+   "address": "4005 S Emerson Ave, Indianapolis, IN 46203",
+   "phone": "463-999-8820",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/7276.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/7276.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/7276.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Public Storage — 3231 N Arlington Ave",
+   "category": "storage",
+   "area": "3231 N Arlington Ave, Indianapolis (46218)",
+   "address": "3231 N Arlington Ave, Indianapolis, IN 46218",
+   "phone": "463-999-8812",
+   "website": "https://www.publicstorage.com/self-storage-in-indianapolis/7279.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-in-indianapolis/7279.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-18).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis/7279.html"
+    },
+    {
+     "label": "Public Storage Indianapolis city page",
+     "url": "https://www.publicstorage.com/self-storage-in-indianapolis"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ]
+}
