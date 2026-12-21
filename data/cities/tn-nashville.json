@@ -1,0 +1,708 @@
+{
+ "slug": "tn-nashville",
+ "city": "Nashville",
+ "citySlug": "nashville",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "focus": "Nashville area: 9 Public Storage facilities in Nashville shown on Public Storage’s Nashville city page, plus 3 Public Storage facilities in neighboring Madison",
+ "lastUpdated": "2026-12-20",
+ "intro": "These Nashville-area listings were checked on Public Storage’s own facility pages on December 20, 2026: the 9 facilities in Nashville itself shown on Public Storage’s Nashville city listing (Rep John Lewis Way S, 3rd Ave S, Elm Hill Pike, Charlotte Pike, Dickerson Pike, McNally Drive, Welshwood Drive, Metroplex Drive, and Nolensville Pike), plus 3 facilities in neighboring Madison (Williams Ave, Gallatin Pike N, and Myatt Drive), which appears on the same city listing. Extra Space Storage, CubeSmart, independents, and other suburbs such as Antioch, Hermitage, and Brentwood were not researched for this first pass, so this is not metro-wide coverage. All 12 facilities publish gate access hours of 6:00 AM – 10:00 PM daily, and none is flagged as 24-hour access. 9 pages display a “24/7 Access Available” badge, which we note on those listings. Office hours match the access hours except at 6346 Nolensville Pike, which publishes shorter office hours. 8 list climate-controlled storage among their facility features. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 800 Rep John Lewis Way S, Nashville",
+   "category": "storage",
+   "area": "800 Rep John Lewis Way S, Nashville (37203)",
+   "address": "800 Rep John Lewis Way S, Nashville, TN 37203",
+   "phone": "615-649-5032",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/5297.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/5297.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/5297.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 825 3rd Ave S, Nashville",
+   "category": "storage",
+   "area": "825 3rd Ave S, Nashville (37210)",
+   "address": "825 3rd Ave S, Nashville, TN 37210",
+   "phone": "629-204-3981",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/5620.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/5620.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/5620.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 1997 Elm Hill Pike, Nashville",
+   "category": "storage",
+   "area": "1997 Elm Hill Pike, Nashville (37210)",
+   "address": "1997 Elm Hill Pike, Nashville, TN 37210",
+   "phone": "615-457-8648",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/955.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/955.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily and does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/955.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 6117 Charlotte Pike, Nashville",
+   "category": "storage",
+   "area": "6117 Charlotte Pike, Nashville (37209)",
+   "address": "6117 Charlotte Pike, Nashville, TN 37209",
+   "phone": "615-649-6288",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/881.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/881.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/881.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 3125 Dickerson Pike, Nashville",
+   "category": "storage",
+   "area": "3125 Dickerson Pike, Nashville (37207)",
+   "address": "3125 Dickerson Pike, Nashville, TN 37207",
+   "phone": "615-369-1013",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/424.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/424.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/424.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 450 McNally Drive, Nashville",
+   "category": "storage",
+   "area": "450 McNally Drive, Nashville (37211)",
+   "address": "450 McNally Drive, Nashville, TN 37211",
+   "phone": "615-649-5469",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/660.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/660.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily and does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/660.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 408 Welshwood Drive, Nashville",
+   "category": "storage",
+   "area": "408 Welshwood Drive, Nashville (37211)",
+   "address": "408 Welshwood Drive, Nashville, TN 37211",
+   "phone": "615-649-5775",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/632.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/632.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/632.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 424 Metroplex Drive, Nashville",
+   "category": "storage",
+   "area": "424 Metroplex Drive, Nashville (37211)",
+   "address": "424 Metroplex Drive, Nashville, TN 37211",
+   "phone": "615-823-5771",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/617.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/617.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily and does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/617.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 6346 Nolensville Pike, Nashville",
+   "category": "storage",
+   "area": "6346 Nolensville Pike, Nashville (37211)",
+   "address": "6346 Nolensville Pike, Nashville, TN 37211",
+   "phone": "615-694-1774",
+   "website": "https://www.publicstorage.com/self-storage-tn-nashville/6297.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-nashville/6297.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes office hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday and Sunday, shorter than the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville/6297.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 201 Williams Ave, Madison",
+   "category": "storage",
+   "area": "201 Williams Ave, Madison (37115)",
+   "address": "201 Williams Ave, Madison, TN 37115",
+   "phone": "615-823-5814",
+   "website": "https://www.publicstorage.com/self-storage-tn-madison/428.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-madison/428.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is listed in its facility features. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-madison/428.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 1546 Gallatin Pike N, Madison",
+   "category": "storage",
+   "area": "1546 Gallatin Pike N, Madison (37115)",
+   "address": "1546 Gallatin Pike N, Madison, TN 37115",
+   "phone": "615-457-8642",
+   "website": "https://www.publicstorage.com/self-storage-tn-madison/421.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-madison/421.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-madison/421.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Public Storage — 671 Myatt Drive, Madison",
+   "category": "storage",
+   "area": "671 Myatt Drive, Madison (37115)",
+   "address": "671 Myatt Drive, Madison, TN 37115",
+   "phone": "615-823-5816",
+   "website": "https://www.publicstorage.com/self-storage-tn-madison/427.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-tn-madison/427.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "Office hours from the facility page match the access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page says all rentals are month to month; climate-control storage is not listed in its facility features. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-20).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-tn-madison/427.html"
+    },
+    {
+     "label": "Public Storage Nashville city page",
+     "url": "https://www.publicstorage.com/self-storage-tn-nashville"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ]
+}
