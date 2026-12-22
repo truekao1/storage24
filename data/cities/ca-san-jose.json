@@ -1,0 +1,592 @@
+{
+ "slug": "ca-san-jose",
+ "city": "San Jose",
+ "citySlug": "san-jose",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Jose: the 10 Public Storage facilities in San Jose shown on Public Storage’s San Jose city page",
+ "lastUpdated": "2026-12-21",
+ "intro": "These San Jose listings were checked on Public Storage’s own facility pages on December 21, 2026: the 10 facilities in San Jose shown on Public Storage’s San Jose city listing (Felipe Ave, Tully Road at 475, 2255 and 150, Quimby Road, Aborn Road, Mabury Road, Story Road, Lenfest Rd, and Spring St). Extra Space Storage, CubeSmart, StorQuest, independents, and neighboring cities were not researched for this first pass, so this is not metro-wide coverage. Published access hours range from 6:00 AM – 5:00 PM on weekends at several facilities to 6:00 AM – 10:00 PM daily at Quimby Road and Aborn Road; none publishes 24-hour access in its hours table, although Quimby Road and Aborn Road display a “24/7 Access Available” badge, which we note on those listings. Only 1020 Spring St publishes separate office hours. Two facilities (150 Tully Road and 684 Lenfest Rd) list climate-controlled storage. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 965 Felipe Ave, San Jose",
+   "category": "storage",
+   "area": "965 Felipe Ave, San Jose (95122)",
+   "address": "965 Felipe Ave, San Jose, CA 95122",
+   "phone": "408-703-1143",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/154.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/154.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 6:00 PM",
+    "sunday": "6:00 AM – 6:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 6:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 6:00 PM",
+    "sunday": "6:00 AM – 6:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/154.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 475 Tully Road, San Jose",
+   "category": "storage",
+   "area": "475 Tully Road, San Jose (95111)",
+   "address": "475 Tully Road, San Jose, CA 95111",
+   "phone": "408-673-9160",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/156.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/156.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday and Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/156.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 2380 Quimby Road, San Jose",
+   "category": "storage",
+   "area": "2380 Quimby Road, San Jose (95122)",
+   "address": "2380 Quimby Road, San Jose, CA 95122",
+   "phone": "408-620-4489",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/231.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/231.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/231.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 2255 Tully Road, San Jose",
+   "category": "storage",
+   "area": "2255 Tully Road, San Jose (95122)",
+   "address": "2255 Tully Road, San Jose, CA 95122",
+   "phone": "408-620-4538",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/238.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/238.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday and Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/238.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 1685 Aborn Road, San Jose",
+   "category": "storage",
+   "area": "1685 Aborn Road, San Jose (95121)",
+   "address": "1685 Aborn Road, San Jose, CA 95121",
+   "phone": "408-620-4492",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/265.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/265.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Move-In & Access Hours” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/265.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 1395 Mabury Road, San Jose",
+   "category": "storage",
+   "area": "1395 Mabury Road, San Jose (95133)",
+   "address": "1395 Mabury Road, San Jose, CA 95133",
+   "phone": "408-703-1211",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/266.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/266.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday and Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Move-In & Access Hours” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/266.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 150 Tully Road, San Jose",
+   "category": "storage",
+   "area": "150 Tully Road, San Jose (95111)",
+   "address": "150 Tully Road, San Jose, CA 95111",
+   "phone": "408-703-1146",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/320.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/320.html",
+   "accessHours": {
+    "monday": "8:00 AM – 6:00 PM",
+    "tuesday": "8:00 AM – 6:00 PM",
+    "wednesday": "8:00 AM – 6:00 PM",
+    "thursday": "8:00 AM – 6:00 PM",
+    "friday": "8:00 AM – 6:00 PM",
+    "saturday": "8:00 AM – 6:00 PM",
+    "sunday": "8:00 AM – 6:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 8:00 AM – 6:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "8:00 AM – 6:00 PM",
+    "tuesday": "8:00 AM – 6:00 PM",
+    "wednesday": "8:00 AM – 6:00 PM",
+    "thursday": "8:00 AM – 6:00 PM",
+    "friday": "8:00 AM – 6:00 PM",
+    "saturday": "8:00 AM – 6:00 PM",
+    "sunday": "8:00 AM – 6:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/320.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 1500 Story Road, San Jose",
+   "category": "storage",
+   "area": "1500 Story Road, San Jose (95122)",
+   "address": "1500 Story Road, San Jose, CA 95122",
+   "phone": "408-766-4058",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/437.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/437.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 6:00 PM Monday–Friday and 6:00 AM – 5:00 PM Saturday and Sunday. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 5:00 PM",
+    "sunday": "6:00 AM – 5:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/437.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 684 Lenfest Rd, San Jose",
+   "category": "storage",
+   "area": "684 Lenfest Rd, San Jose (95133)",
+   "address": "684 Lenfest Rd, San Jose, CA 95133",
+   "phone": "408-495-2050",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/5228.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/5228.html",
+   "accessHours": {
+    "monday": "6:00 AM – 7:00 PM",
+    "tuesday": "6:00 AM – 7:00 PM",
+    "wednesday": "6:00 AM – 7:00 PM",
+    "thursday": "6:00 AM – 7:00 PM",
+    "friday": "6:00 AM – 7:00 PM",
+    "saturday": "6:00 AM – 7:00 PM",
+    "sunday": "6:00 AM – 7:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 7:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 7:00 PM",
+    "tuesday": "6:00 AM – 7:00 PM",
+    "wednesday": "6:00 AM – 7:00 PM",
+    "thursday": "6:00 AM – 7:00 PM",
+    "friday": "6:00 AM – 7:00 PM",
+    "saturday": "6:00 AM – 7:00 PM",
+    "sunday": "6:00 AM – 7:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists climate-control storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/5228.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Public Storage — 1020 Spring St, San Jose",
+   "category": "storage",
+   "area": "1020 Spring St, San Jose (95110)",
+   "address": "1020 Spring St, San Jose, CA 95110",
+   "phone": "408-831-9915",
+   "website": "https://www.publicstorage.com/self-storage-ca-san-jose/6261.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ca-san-jose/6261.html",
+   "accessHours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 6:00 PM",
+    "sunday": "6:00 AM – 6:00 PM",
+    "notes": "The facility page publishes “Gate Access Hours” hours of 6:00 AM – 6:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes office hours of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday and Sunday, separate from the gate access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 6:00 PM",
+    "tuesday": "6:00 AM – 6:00 PM",
+    "wednesday": "6:00 AM – 6:00 PM",
+    "thursday": "6:00 AM – 6:00 PM",
+    "friday": "6:00 AM – 6:00 PM",
+    "saturday": "6:00 AM – 6:00 PM",
+    "sunday": "6:00 AM – 6:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-21).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose/6261.html"
+    },
+    {
+     "label": "Public Storage San Jose city page",
+     "url": "https://www.publicstorage.com/self-storage-ca-san-jose"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ]
+}
