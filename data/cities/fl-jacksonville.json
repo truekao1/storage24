@@ -1,0 +1,592 @@
+{
+ "slug": "fl-jacksonville",
+ "city": "Jacksonville",
+ "citySlug": "jacksonville",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Jacksonville: the 10 Public Storage facilities in Jacksonville linked from Public Storage’s Jacksonville city page",
+ "lastUpdated": "2026-12-22",
+ "intro": "These Jacksonville listings were checked on Public Storage’s own facility pages on December 22, 2026: the 10 facilities in Jacksonville linked from Public Storage’s Jacksonville city listing (6665 Wiley Road, 6219 Roosevelt Blvd, 3424 Southside Blvd, 5757 University Blvd W, 8523 Baymeadows Road, 6333 Arlington Expressway, 979 Lane Ave, South, 5340 Catoma Street, 5751 Beach Blvd, 5708 Fort Caroline Road). Public Storage’s city page says the company has 21 facilities in Jacksonville, so this is a sample of its linked locations, not every Public Storage site, and Extra Space Storage, CubeSmart, independents, and neighboring cities were not researched for this first pass. Every listed facility publishes access hours and office hours of 6:00 AM – 10:00 PM daily. 7 of them (6665 Wiley Road, 6219 Roosevelt Blvd, 5757 University Blvd W, 8523 Baymeadows Road, 6333 Arlington Expressway, 979 Lane Ave, South, 5708 Fort Caroline Road) also display a “24/7 Access Available” badge, which we note on those listings without flagging them as 24-hour access, because the published hours table is shorter. 5 facilities (6219 Roosevelt Blvd, 3424 Southside Blvd, 5340 Catoma Street, 5751 Beach Blvd, 5708 Fort Caroline Road) list climate-controlled storage. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 6665 Wiley Road, Jacksonville",
+   "category": "storage",
+   "area": "6665 Wiley Road, Jacksonville (32210)",
+   "address": "6665 Wiley Road, Jacksonville, FL 32210",
+   "phone": "904-701-7275",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/1043.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/1043.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/1043.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 6219 Roosevelt Blvd, Jacksonville",
+   "category": "storage",
+   "area": "6219 Roosevelt Blvd, Jacksonville (32244)",
+   "address": "6219 Roosevelt Blvd, Jacksonville, FL 32244",
+   "phone": "904-701-7238",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/122.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/122.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/122.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 3424 Southside Blvd, Jacksonville",
+   "category": "storage",
+   "area": "3424 Southside Blvd, Jacksonville (32216)",
+   "address": "3424 Southside Blvd, Jacksonville, FL 32216",
+   "phone": "904-701-7199",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/167.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/167.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/167.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 5757 University Blvd W, Jacksonville",
+   "category": "storage",
+   "area": "5757 University Blvd W, Jacksonville (32216)",
+   "address": "5757 University Blvd W, Jacksonville, FL 32216",
+   "phone": "904-701-7219",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/203.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/203.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/203.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 8523 Baymeadows Road, Jacksonville",
+   "category": "storage",
+   "area": "8523 Baymeadows Road, Jacksonville (32256)",
+   "address": "8523 Baymeadows Road, Jacksonville, FL 32256",
+   "phone": "904-701-7223",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/452.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/452.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/452.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 6333 Arlington Expressway, Jacksonville",
+   "category": "storage",
+   "area": "6333 Arlington Expressway, Jacksonville (32211)",
+   "address": "6333 Arlington Expressway, Jacksonville, FL 32211",
+   "phone": "904-701-7201",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/456.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/456.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/456.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 979 Lane Ave, South, Jacksonville",
+   "category": "storage",
+   "area": "979 Lane Ave, South, Jacksonville (32205)",
+   "address": "979 Lane Ave, South, Jacksonville, FL 32205",
+   "phone": "904-701-7250",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/468.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/468.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/468.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 5340 Catoma Street, Jacksonville",
+   "category": "storage",
+   "area": "5340 Catoma Street, Jacksonville (32210)",
+   "address": "5340 Catoma Street, Jacksonville, FL 32210",
+   "phone": "904-701-7252",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/470.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/470.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/470.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 5751 Beach Blvd, Jacksonville",
+   "category": "storage",
+   "area": "5751 Beach Blvd, Jacksonville (32207)",
+   "address": "5751 Beach Blvd, Jacksonville, FL 32207",
+   "phone": "904-938-2487",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/6490.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/6490.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/6490.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Public Storage — 5708 Fort Caroline Road, Jacksonville",
+   "category": "storage",
+   "area": "5708 Fort Caroline Road, Jacksonville (32277)",
+   "address": "5708 Fort Caroline Road, Jacksonville, FL 32277",
+   "phone": "904-701-7233",
+   "website": "https://www.publicstorage.com/self-storage-fl-jacksonville/711.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-fl-jacksonville/711.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-22).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville/711.html"
+    },
+    {
+     "label": "Public Storage Jacksonville city page",
+     "url": "https://www.publicstorage.com/self-storage-fl-jacksonville"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ]
+}
