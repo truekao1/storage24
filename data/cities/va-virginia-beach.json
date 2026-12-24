@@ -1,0 +1,592 @@
+{
+ "slug": "va-virginia-beach",
+ "city": "Virginia Beach",
+ "citySlug": "virginia-beach",
+ "state": "VA",
+ "stateName": "Virginia",
+ "focus": "Virginia Beach: the 10 Public Storage facilities in Virginia Beach linked from Public Storage’s Virginia Beach city page",
+ "lastUpdated": "2026-12-23",
+ "intro": "These Virginia Beach listings were checked on Public Storage’s own facility pages on December 23, 2026: the 10 facilities in Virginia Beach linked from Public Storage’s Virginia Beach city listing (612 Village Drive, 1489 General Booth Blvd, 608 S Lynnhaven Rd, 3380 Holland Road, 3033 Buckner Blvd, 448 S Independence Blvd, 2109 Greenwell Road, 4400 Princess Anne Road, 5529 Virginia Beach Blvd, 5728 Southern Blvd). Extra Space Storage, CubeSmart, independents, and neighboring cities such as Norfolk and Chesapeake were not researched for this first pass, so this is not metro-wide coverage. Every listed facility publishes hours of 6:00 AM – 10:00 PM daily, labeled “Property Open” on most pages and “Move-In & Access Hours” at 2109 Greenwell Road and 5529 Virginia Beach Blvd; none lists separate office hours. 9 of them (612 Village Drive, 1489 General Booth Blvd, 608 S Lynnhaven Rd, 3380 Holland Road, 3033 Buckner Blvd, 2109 Greenwell Road, 4400 Princess Anne Road, 5529 Virginia Beach Blvd, 5728 Southern Blvd) also display a “24/7 Access Available” badge, which we note on those listings without flagging them as 24-hour access, because the published hours table is shorter; 448 S Independence Blvd does not show that badge. 6 facilities (612 Village Drive, 608 S Lynnhaven Rd, 3033 Buckner Blvd, 2109 Greenwell Road, 4400 Princess Anne Road, 5529 Virginia Beach Blvd) list climate-controlled storage. Every facility page says all rentals are month to month, with a one-time $29 admin fee. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 612 Village Drive, Virginia Beach",
+   "category": "storage",
+   "area": "612 Village Drive, Virginia Beach (23454)",
+   "address": "612 Village Drive, Virginia Beach, VA 23454",
+   "phone": "757-918-7693",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1816.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1816.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. It also notes a full service kiosk is available. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1816.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 1489 General Booth Blvd, Virginia Beach",
+   "category": "storage",
+   "area": "1489 General Booth Blvd, Virginia Beach (23454)",
+   "address": "1489 General Booth Blvd, Virginia Beach, VA 23454",
+   "phone": "757-918-7703",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1062.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1062.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1062.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 608 S Lynnhaven Rd, Virginia Beach",
+   "category": "storage",
+   "area": "608 S Lynnhaven Rd, Virginia Beach (23452)",
+   "address": "608 S Lynnhaven Rd, Virginia Beach, VA 23452",
+   "phone": "757-239-3631",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/5293.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/5293.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/5293.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 3380 Holland Road, Virginia Beach",
+   "category": "storage",
+   "area": "3380 Holland Road, Virginia Beach (23452)",
+   "address": "3380 Holland Road, Virginia Beach, VA 23452",
+   "phone": "757-453-3820",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1070.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1070.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. It also notes a full service kiosk is available. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1070.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 3033 Buckner Blvd, Virginia Beach",
+   "category": "storage",
+   "area": "3033 Buckner Blvd, Virginia Beach (23453)",
+   "address": "3033 Buckner Blvd, Virginia Beach, VA 23453",
+   "phone": "757-263-4810",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1817.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1817.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1817.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 448 S Independence Blvd, Virginia Beach",
+   "category": "storage",
+   "area": "448 S Independence Blvd, Virginia Beach (23452)",
+   "address": "448 S Independence Blvd, Virginia Beach, VA 23452",
+   "phone": "757-918-7686",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1147.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1147.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It does not show a 24/7 access badge."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1147.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 2109 Greenwell Road, Virginia Beach",
+   "category": "storage",
+   "area": "2109 Greenwell Road, Virginia Beach (23455)",
+   "address": "2109 Greenwell Road, Virginia Beach, VA 23455",
+   "phone": "757-918-7711",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1810.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1810.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Move-In & Access Hours” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1810.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 4400 Princess Anne Road, Virginia Beach",
+   "category": "storage",
+   "area": "4400 Princess Anne Road, Virginia Beach (23462)",
+   "address": "4400 Princess Anne Road, Virginia Beach, VA 23462",
+   "phone": "757-918-7688",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1818.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1818.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. It also notes a full service kiosk is available. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1818.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 5529 Virginia Beach Blvd, Virginia Beach",
+   "category": "storage",
+   "area": "5529 Virginia Beach Blvd, Virginia Beach (23462)",
+   "address": "5529 Virginia Beach Blvd, Virginia Beach, VA 23462",
+   "phone": "757-918-7697",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1809.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1809.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Move-In & Access Hours” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1809.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Public Storage — 5728 Southern Blvd, Virginia Beach",
+   "category": "storage",
+   "area": "5728 Southern Blvd, Virginia Beach (23462)",
+   "address": "5728 Southern Blvd, Virginia Beach, VA 23462",
+   "phone": "757-918-7702",
+   "website": "https://www.publicstorage.com/self-storage-va-virginia-beach/1134.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-va-virginia-beach/1134.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The facility page publishes only “Property Open” hours and does not list separate office hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-23).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach/1134.html"
+    },
+    {
+     "label": "Public Storage Virginia Beach city page",
+     "url": "https://www.publicstorage.com/self-storage-va-virginia-beach"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ]
+}
