@@ -1,0 +1,584 @@
+{
+ "slug": "ri-providence",
+ "city": "Providence",
+ "citySlug": "providence",
+ "state": "RI",
+ "stateName": "Rhode Island",
+ "focus": "Providence area: the 8 Rhode Island Public Storage facilities linked from Public Storage’s Providence city page (Providence, North Providence, Cranston, Warwick, Johnston, Tiverton) plus 2 Extra Space Storage facilities in Providence",
+ "lastUpdated": "2026-12-24",
+ "intro": "These Providence-area listings were checked on operator-owned facility pages on December 24, 2026. Public Storage’s Providence city page links only one facility inside Providence itself (345 Harris Ave), so this page also includes the other Rhode Island Public Storage facilities linked from that page, in North Providence (1130 Mineral Spring Ave), Cranston (604 Park Ave and 71 Freeway Drive), Warwick (50 Okeefe Ln and 32 Jefferson Blvd), Johnston (1825 Plainfield Pike) and Tiverton (14 Progress Way), plus two Extra Space Storage facilities in Providence (1117 Eddy St and 840 Manton Ave). Public Storage facilities in Taunton and Somerset, Massachusetts, that also appear on the Providence page, CubeSmart, independents, and Extra Space’s North Providence location marked “coming soon” were not included. Every Public Storage facility listed publishes access hours of 6:00 AM – 10:00 PM daily; 4 of them (1130 Mineral Spring Ave, 604 Park Ave, 71 Freeway Drive, 1825 Plainfield Pike) also display a “24/7 Access Available” badge, which we note without flagging them as 24-hour access because the published hours table is shorter. Both Extra Space facilities publish access hours of 6:00 AM – 10:00 PM daily, with office hours of 9:30 AM – 6:00 PM Monday–Friday, 9:00 AM – 5:30 PM Saturday and closed Sunday. Climate-controlled storage is listed at 345 Harris Ave, 604 Park Ave, 32 Jefferson Blvd, 1825 Plainfield Pike, 14 Progress Way, and both Extra Space facilities. All listed facilities describe month-to-month rentals. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 345 Harris Ave, Providence",
+   "category": "storage",
+   "area": "345 Harris Ave, Providence (02909)",
+   "address": "345 Harris Ave, Providence, RI 02909",
+   "phone": "401-799-8186",
+   "website": "https://www.publicstorage.com/self-storage-ri-providence/6310.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-providence/6310.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence/6310.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 1130 Mineral Spring Ave, North Providence",
+   "category": "storage",
+   "area": "1130 Mineral Spring Ave, North Providence (02904)",
+   "address": "1130 Mineral Spring Ave, North Providence, RI 02904",
+   "phone": "401-834-7467",
+   "website": "https://www.publicstorage.com/self-storage-ri-north-providence/897.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-north-providence/897.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-north-providence/897.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 604 Park Ave, Cranston",
+   "category": "storage",
+   "area": "604 Park Ave, Cranston (02910)",
+   "address": "604 Park Ave, Cranston, RI 02910",
+   "phone": "401-400-3355",
+   "website": "https://www.publicstorage.com/self-storage-ri-cranston/2298.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-cranston/2298.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-cranston/2298.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 71 Freeway Drive, Cranston",
+   "category": "storage",
+   "area": "71 Freeway Drive, Cranston (02920)",
+   "address": "71 Freeway Drive, Cranston, RI 02920",
+   "phone": "401-400-4179",
+   "website": "https://www.publicstorage.com/self-storage-ri-cranston/1067.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-cranston/1067.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-cranston/1067.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 50 Okeefe Ln, Warwick",
+   "category": "storage",
+   "area": "50 Okeefe Ln, Warwick (02888)",
+   "address": "50 Okeefe Ln, Warwick, RI 02888",
+   "phone": "401-746-3798",
+   "website": "https://www.publicstorage.com/self-storage-ri-warwick/7226.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-warwick/7226.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-warwick/7226.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 32 Jefferson Blvd, Warwick",
+   "category": "storage",
+   "area": "32 Jefferson Blvd, Warwick (02888)",
+   "address": "32 Jefferson Blvd, Warwick, RI 02888",
+   "phone": "401-895-5366",
+   "website": "https://www.publicstorage.com/self-storage-ri-warwick/6439.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-warwick/6439.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-warwick/6439.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 1825 Plainfield Pike, Johnston",
+   "category": "storage",
+   "area": "1825 Plainfield Pike, Johnston (02919)",
+   "address": "1825 Plainfield Pike, Johnston, RI 02919",
+   "phone": "401-867-7240",
+   "website": "https://www.publicstorage.com/self-storage-ri-johnston/6073.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-johnston/6073.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-johnston/6073.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Public Storage — 14 Progress Way, Tiverton",
+   "category": "storage",
+   "area": "14 Progress Way, Tiverton (02878)",
+   "address": "14 Progress Way, Tiverton, RI 02878",
+   "phone": "401-375-9993",
+   "website": "https://www.publicstorage.com/self-storage-ri-tiverton/7834.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-ri-tiverton/7834.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Gate Access Hours” of 6:00 AM – 10:00 PM daily, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:30 AM – 5:00 PM",
+    "sunday": "9:30 AM – 5:00 PM",
+    "notes": "The facility page publishes “Office Hours” of 9:30 AM – 6:00 PM Monday–Friday and 9:30 AM – 5:00 PM Saturday–Sunday."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-24).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-ri-tiverton/7834.html"
+    },
+    {
+     "label": "Public Storage Providence city page",
+     "url": "https://www.publicstorage.com/self-storage-ri-providence"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Extra Space Storage — 1117 Eddy St, Providence",
+   "category": "storage",
+   "area": "1117 Eddy St at Aldrich St, just off I-95, south Providence (02905)",
+   "address": "1117 Eddy St, Providence, RI 02905",
+   "phone": "(401) 600-4210",
+   "website": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/7766/",
+   "bookingUrl": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/7766/",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access” hours of 6:00 AM - 10:00 PM daily. It also shows a “24/7 Access” label marked “With upgrade,” so confirm upgrade terms with the facility; we do not flag it as 24-hour access because the published access hours are shorter."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the facility page (Sunday listed as Closed). Phone shown is the facility number in the page’s company details; the page lists (401) 900-5125 as the current-customer line."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page’s FAQ says the leases customers sign are month by month. Units listed on the page are labeled climate controlled, and the page describes drive-up units, a drive-in building, a covered heated loading bay, elevators, and video surveillance.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "Extra Space Storage facility page",
+     "url": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/7766/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Extra Space Storage — 840 Manton Ave, Providence",
+   "category": "storage",
+   "area": "840 Manton Ave near Palfrey Pl and Chalkstone Ave, Manton / west Providence (02909)",
+   "address": "840 Manton Ave, Providence, RI 02909",
+   "phone": "(401) 266-3369",
+   "website": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/5443/",
+   "bookingUrl": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/5443/",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Access” hours of 6:00 AM - 10:00 PM daily. Its amenities list says “Extended access hours are standard,” but the published access table is shorter, so we do not flag it as 24-hour access."
+   },
+   "officeHours": {
+    "monday": "9:30 AM – 6:00 PM",
+    "tuesday": "9:30 AM – 6:00 PM",
+    "wednesday": "9:30 AM – 6:00 PM",
+    "thursday": "9:30 AM – 6:00 PM",
+    "friday": "9:30 AM – 6:00 PM",
+    "saturday": "9:00 AM – 5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the facility page (Sunday listed as Closed). Phone shown is the facility number in the page’s company details; the page lists (401) 276-6400 as the current-customer line."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page’s FAQ says the facility offers short-term and long-term rental options with month-to-month leases. Units listed on the page are labeled climate controlled, and the page describes drive-up access, indoor vehicle storage, Bluetooth access, and electronic gate access.",
+   "feeNotes": null,
+   "sources": [
+    {
+     "label": "Extra Space Storage facility page",
+     "url": "https://www.extraspace.com/storage/facilities/us/rhode_island/providence/5443/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ]
+}
