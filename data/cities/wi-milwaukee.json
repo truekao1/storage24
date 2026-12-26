@@ -1,0 +1,592 @@
+{
+ "slug": "wi-milwaukee",
+ "city": "Milwaukee",
+ "citySlug": "milwaukee",
+ "state": "WI",
+ "stateName": "Wisconsin",
+ "focus": "Milwaukee area: the 10 Public Storage facilities shown on the first page of Public Storage’s Milwaukee city results (8 in Milwaukee, plus 1 in Greenfield and 1 in West Allis)",
+ "lastUpdated": "2026-12-25",
+ "intro": "These Milwaukee-area listings were checked on operator-owned facility pages on December 25, 2026. They are the 10 Public Storage facilities shown on the first page of Public Storage’s Milwaukee city results: eight in Milwaukee itself (6676 W Appleton Ave, 535 S 84th Street, 900 W Layton Ave, 5014 S 13th Street, 6049 N 77th Street, 5730 N Lovers Lane Road, 7415 West Dean Road and 8824 W Brown Deer Road), plus 4750 S 108th Street in Greenfield and 11122 W Lincoln Ave in West Allis, both bordering Milwaukee. Public Storage says it has 18 facilities in Milwaukee, and its second results page shows further facilities in suburbs such as Oak Creek, Brown Deer, Waukesha, Germantown, Grafton and Racine; those, along with Extra Space Storage, CubeSmart and independents, were not included. Every listed facility publishes access hours and office hours of 6:00 AM – 10:00 PM daily. Eight of them (all except 5730 N Lovers Lane Road and 7415 West Dean Road) also display a “24/7 Access Available” badge, which we note without flagging them as 24-hour access because the published hours table is shorter. Only 7415 West Dean Road lists Climate Control Storage among its features. All listed facilities say all rentals are month to month. Unit prices change daily, so we link to each facility page instead of copying rates.",
+ "listings": [
+  {
+   "name": "Public Storage — 6676 W Appleton Ave, Milwaukee",
+   "category": "storage",
+   "area": "6676 W Appleton Ave, Milwaukee (53216)",
+   "address": "6676 W Appleton Ave, Milwaukee, WI 53216",
+   "phone": "414-395-0192",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1318.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1318.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1318.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 535 S 84th Street, Milwaukee",
+   "category": "storage",
+   "area": "535 S 84th Street, Milwaukee (53214)",
+   "address": "535 S 84th Street, Milwaukee, WI 53214",
+   "phone": "414-395-0259",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1376.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1376.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1376.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 900 W Layton Ave, Milwaukee",
+   "category": "storage",
+   "area": "900 W Layton Ave, Milwaukee (53221)",
+   "address": "900 W Layton Ave, Milwaukee, WI 53221",
+   "phone": "414-395-0271",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1274.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1274.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1274.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 5014 S 13th Street, Milwaukee",
+   "category": "storage",
+   "area": "5014 S 13th Street, Milwaukee (53221)",
+   "address": "5014 S 13th Street, Milwaukee, WI 53221",
+   "phone": "414-255-3923",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1549.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1549.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1549.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 6049 N 77th Street, Milwaukee",
+   "category": "storage",
+   "area": "6049 N 77th Street, Milwaukee (53218)",
+   "address": "6049 N 77th Street, Milwaukee, WI 53218",
+   "phone": "414-386-2354",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1532.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1532.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1532.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 5730 N Lovers Lane Road, Milwaukee",
+   "category": "storage",
+   "area": "5730 N Lovers Lane Road, Milwaukee (53225)",
+   "address": "5730 N Lovers Lane Road, Milwaukee, WI 53225",
+   "phone": "414-395-0668",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1302.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1302.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1302.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 7415 West Dean Road, Milwaukee",
+   "category": "storage",
+   "area": "7415 West Dean Road, Milwaukee (53223)",
+   "address": "7415 West Dean Road, Milwaukee, WI 53223",
+   "phone": "414-386-2349",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1423.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1423.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It does not display a “24/7 Access Available” badge."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": true,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page lists Climate Control Storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1423.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 8824 W Brown Deer Road, Milwaukee",
+   "category": "storage",
+   "area": "8824 W Brown Deer Road, Milwaukee (53224)",
+   "address": "8824 W Brown Deer Road, Milwaukee, WI 53224",
+   "phone": "414-395-0756",
+   "website": "https://www.publicstorage.com/self-storage-wi-milwaukee/1249.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-milwaukee/1249.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Move-In & Access Hours” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee/1249.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 4750 S 108th Street, Greenfield",
+   "category": "storage",
+   "area": "4750 S 108th Street, Greenfield (53228)",
+   "address": "4750 S 108th Street, Greenfield, WI 53228",
+   "phone": "414-482-5081",
+   "website": "https://www.publicstorage.com/self-storage-wi-greenfield/1285.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-greenfield/1285.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-greenfield/1285.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Public Storage — 11122 W Lincoln Ave, West Allis",
+   "category": "storage",
+   "area": "11122 W Lincoln Ave, West Allis (53227)",
+   "address": "11122 W Lincoln Ave, West Allis, WI 53227",
+   "phone": "414-395-0478",
+   "website": "https://www.publicstorage.com/self-storage-wi-west-allis/1565.html",
+   "bookingUrl": "https://www.publicstorage.com/self-storage-wi-west-allis/1565.html",
+   "accessHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+   },
+   "officeHours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM",
+    "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+   },
+   "hours": {
+    "monday": "6:00 AM – 10:00 PM",
+    "tuesday": "6:00 AM – 10:00 PM",
+    "wednesday": "6:00 AM – 10:00 PM",
+    "thursday": "6:00 AM – 10:00 PM",
+    "friday": "6:00 AM – 10:00 PM",
+    "saturday": "6:00 AM – 10:00 PM",
+    "sunday": "6:00 AM – 10:00 PM"
+   },
+   "flags": {
+    "open24Hours": false,
+    "climateControl": false,
+    "monthToMonth": true,
+    "deliveriesAccepted": false,
+    "extendedAccessOnRequest": false
+   },
+   "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+   "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-25).",
+   "sources": [
+    {
+     "label": "Public Storage facility page",
+     "url": "https://www.publicstorage.com/self-storage-wi-west-allis/1565.html"
+    },
+    {
+     "label": "Public Storage Milwaukee city page",
+     "url": "https://www.publicstorage.com/self-storage-wi-milwaukee"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ]
+}
