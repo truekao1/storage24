@@ -1,0 +1,592 @@
+{
+  "slug": "nc-raleigh",
+  "city": "Raleigh",
+  "citySlug": "raleigh",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "focus": "Raleigh: 10 Public Storage facilities in Raleigh shown on Public Storage’s Raleigh city page",
+  "lastUpdated": "2026-12-26",
+  "intro": "These Raleigh listings were checked on operator-owned facility pages on December 26, 2026. They are 10 Public Storage facilities in Raleigh listed on Public Storage’s Raleigh city page: 5105 Departure Drive, 3500 Maitland Drive, 4222 Atlantic Ave, 4243 Poole Road, 3701 S Wilmington Street, 1400 Capital Blvd, 4121 Commodity Pkwy, 4615 Beryl Rd, 6501 Hillsborough St and 2610 Yonkers Road. Other Raleigh facilities, nearby cities such as Cary and Durham, and other operators such as Extra Space Storage, CubeSmart and independents were not included. Every listed facility publishes access hours and office hours of 6:00 AM – 10:00 PM daily. Eight of them (all except 4615 Beryl Rd and 6501 Hillsborough St) also display a “24/7 Access Available” badge, which we note without flagging them as 24-hour access because the published hours table is shorter. Six list Climate Control Storage among their features: 5105 Departure Drive, 4222 Atlantic Ave, 4243 Poole Road, 3701 S Wilmington Street, 1400 Capital Blvd and 4121 Commodity Pkwy. All listed facilities say all rentals are month to month. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 5105 Departure Drive, Raleigh",
+      "category": "storage",
+      "area": "5105 Departure Drive, Raleigh (27616)",
+      "address": "5105 Departure Drive, Raleigh, NC 27616",
+      "phone": "919-999-2152",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/1008.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/1008.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter. A descriptive section on the same page says access is available from 6:00 AM to 9:00 PM daily; the hours table and “Property Open” hours both say 6:00 AM – 10:00 PM. Confirm with the facility."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/1008.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 3500 Maitland Drive, Raleigh",
+      "category": "storage",
+      "area": "3500 Maitland Drive, Raleigh (27610)",
+      "address": "3500 Maitland Drive, Raleigh, NC 27610",
+      "phone": "919-999-2161",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/1023.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/1023.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/1023.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 4222 Atlantic Ave, Raleigh",
+      "category": "storage",
+      "area": "4222 Atlantic Ave, Raleigh (27604)",
+      "address": "4222 Atlantic Ave, Raleigh, NC 27604",
+      "phone": "919-999-2103",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/1791.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/1791.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/1791.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 4243 Poole Road, Raleigh",
+      "category": "storage",
+      "area": "4243 Poole Road, Raleigh (27610)",
+      "address": "4243 Poole Road, Raleigh, NC 27610",
+      "phone": "919-999-2096",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/1794.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/1794.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/1794.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 3701 S Wilmington Street, Raleigh",
+      "category": "storage",
+      "area": "3701 S Wilmington Street, Raleigh (27603)",
+      "address": "3701 S Wilmington Street, Raleigh, NC 27603",
+      "phone": "919-999-2101",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/1795.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/1795.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/1795.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 1400 Capital Blvd, Raleigh",
+      "category": "storage",
+      "area": "1400 Capital Blvd, Raleigh (27603)",
+      "address": "1400 Capital Blvd, Raleigh, NC 27603",
+      "phone": "919-999-2145",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/2122.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/2122.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/2122.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 4121 Commodity Pkwy, Raleigh",
+      "category": "storage",
+      "area": "4121 Commodity Pkwy, Raleigh (27610)",
+      "address": "4121 Commodity Pkwy, Raleigh, NC 27610",
+      "phone": "919-578-9717",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/2475.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/2475.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says all rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/2475.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 4615 Beryl Rd, Raleigh",
+      "category": "storage",
+      "area": "4615 Beryl Rd, Raleigh (27606)",
+      "address": "4615 Beryl Rd, Raleigh, NC 27606",
+      "phone": "984-247-1737",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/6823.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/6823.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/6823.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 6501 Hillsborough St, Raleigh",
+      "category": "storage",
+      "area": "6501 Hillsborough St, Raleigh (27606)",
+      "address": "6501 Hillsborough St, Raleigh, NC 27606",
+      "phone": "910-912-9982",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/6826.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/6826.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/6826.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Public Storage — 2610 Yonkers Road, Raleigh",
+      "category": "storage",
+      "area": "2610 Yonkers Road, Raleigh (27604)",
+      "address": "2610 Yonkers Road, Raleigh, NC 27604",
+      "phone": "919-999-2136",
+      "website": "https://www.publicstorage.com/self-storage-nc-raleigh/993.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-nc-raleigh/993.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes “Property Open” hours of Mon-Sun 6:00 AM - 10:00 PM, and its hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily, the same as its access hours."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says all rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-26).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh/993.html"
+        },
+        {
+          "label": "Public Storage Raleigh city page",
+          "url": "https://www.publicstorage.com/self-storage-nc-raleigh"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
