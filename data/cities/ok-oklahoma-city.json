@@ -1,0 +1,592 @@
+{
+  "slug": "ok-oklahoma-city",
+  "city": "Oklahoma City",
+  "citySlug": "oklahoma-city",
+  "state": "OK",
+  "stateName": "Oklahoma",
+  "focus": "Oklahoma City: 10 Public Storage facilities in Oklahoma City shown on Public Storage’s Oklahoma City page",
+  "lastUpdated": "2026-12-27",
+  "intro": "These Oklahoma City listings were checked on operator-owned facility pages on December 27, 2026. They are 10 Public Storage facilities in Oklahoma City listed on Public Storage’s Oklahoma City page: 2103 SE 44th St, 3401 N Bryant Ave, 6910 South Western Ave, 3007 Southwest 59th St, 5110 NW 10th St, 2420 S Meridian Ave, 201 N Sooner Rd, 5016 W Reno Ave, 4105 S May Ave and 2120 NW 40th St. 2 list Climate Control Storage among their features: 6910 South Western Ave and 5110 NW 10th St. A “24/7 Access Available” badge is noted on the relevant listings but is not treated as 24-hour access when the published hours table is shorter. Other Oklahoma City facilities, nearby Edmond and Midwest City, and other operators such as Extra Space Storage, CubeSmart and independents were not included. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 2103 SE 44th St, Oklahoma City",
+      "category": "storage",
+      "area": "2103 SE 44th St, Oklahoma City (73129)",
+      "address": "2103 SE 44th St, Oklahoma City, OK 73129",
+      "phone": "405-648-9656",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5784.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5784.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5784.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 3401 N Bryant Ave, Oklahoma City",
+      "category": "storage",
+      "area": "3401 N Bryant Ave, Oklahoma City (73121)",
+      "address": "3401 N Bryant Ave, Oklahoma City, OK 73121",
+      "phone": "405-907-2922",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5993.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5993.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/5993.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 6910 South Western Ave, Oklahoma City",
+      "category": "storage",
+      "area": "6910 South Western Ave, Oklahoma City (73139)",
+      "address": "6910 South Western Ave, Oklahoma City, OK 73139",
+      "phone": "405-698-2855",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7250.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7250.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7250.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 3007 Southwest 59th St, Oklahoma City",
+      "category": "storage",
+      "area": "3007 Southwest 59th St, Oklahoma City (73119)",
+      "address": "3007 Southwest 59th St, Oklahoma City, OK 73119",
+      "phone": "405-698-2827",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7251.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7251.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7251.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 5110 NW 10th St, Oklahoma City",
+      "category": "storage",
+      "area": "5110 NW 10th St, Oklahoma City (73127)",
+      "address": "5110 NW 10th St, Oklahoma City, OK 73127",
+      "phone": "405-698-3258",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7473.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7473.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7473.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 2420 S Meridian Ave, Oklahoma City",
+      "category": "storage",
+      "area": "2420 S Meridian Ave, Oklahoma City (73108)",
+      "address": "2420 S Meridian Ave, Oklahoma City, OK 73108",
+      "phone": "405-698-3239",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7484.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7484.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7484.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 201 N Sooner Rd, Oklahoma City",
+      "category": "storage",
+      "area": "201 N Sooner Rd, Oklahoma City (73117)",
+      "address": "201 N Sooner Rd, Oklahoma City, OK 73117",
+      "phone": "405-698-3180",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7487.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7487.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/7487.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 5016 W Reno Ave, Oklahoma City",
+      "category": "storage",
+      "area": "5016 W Reno Ave, Oklahoma City (73127)",
+      "address": "5016 W Reno Ave, Oklahoma City, OK 73127",
+      "phone": "405-418-6974",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/833.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/833.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/833.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 4105 S May Ave, Oklahoma City",
+      "category": "storage",
+      "area": "4105 S May Ave, Oklahoma City (73119)",
+      "address": "4105 S May Ave, Oklahoma City, OK 73119",
+      "phone": "405-418-6977",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/948.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/948.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/948.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Public Storage — 2120 NW 40th St, Oklahoma City",
+      "category": "storage",
+      "area": "2120 NW 40th St, Oklahoma City (73112)",
+      "address": "2120 NW 40th St, Oklahoma City, OK 73112",
+      "phone": "405-778-3712",
+      "website": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/958.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/958.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-27).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city/958.html"
+        },
+        {
+          "label": "Public Storage Oklahoma City page",
+          "url": "https://www.publicstorage.com/self-storage-ok-oklahoma-city"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
