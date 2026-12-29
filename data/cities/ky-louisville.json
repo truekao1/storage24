@@ -1,0 +1,592 @@
+{
+  "slug": "ky-louisville",
+  "city": "Louisville",
+  "citySlug": "louisville",
+  "state": "KY",
+  "stateName": "Kentucky",
+  "focus": "Louisville: 10 Public Storage facilities in Louisville shown on Public Storage’s Louisville page",
+  "lastUpdated": "2026-12-28",
+  "intro": "These Louisville listings were checked on operator-owned facility pages on December 28, 2026. They are 10 Public Storage facilities in Louisville listed on Public Storage’s Louisville page: 6714 Preston Hwy, 4127 Bardstown Road, 4324 Poplar Level Road, 3120 Breckenridge Lane, 1405 Bunton Road, 5550 Greenbelt Hwy, 6713 Strawberry Lane, 7818 Saint Andrews Church Rd, 3818 Bardstown Rd and 6651 Paramount Park Dr. 4 list Climate Control Storage among their features: 5550 Greenbelt Hwy, 6713 Strawberry Lane, 3818 Bardstown Rd and 6651 Paramount Park Dr. A “24/7 Access Available” badge is noted on the relevant listings but is not treated as 24-hour access when the published hours table is shorter. Other Louisville facilities, nearby Jeffersonville and New Albany in Indiana, and other operators such as Extra Space Storage, CubeSmart and independents were not included. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 6714 Preston Hwy, Louisville",
+      "category": "storage",
+      "area": "6714 Preston Hwy, Louisville (40219)",
+      "address": "6714 Preston Hwy, Louisville, KY 40219",
+      "phone": "502-694-7270",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/1053.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/1053.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/1053.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 4127 Bardstown Road, Louisville",
+      "category": "storage",
+      "area": "4127 Bardstown Road, Louisville (40218)",
+      "address": "4127 Bardstown Road, Louisville, KY 40218",
+      "phone": "502-694-7203",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/1069.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/1069.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/1069.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 4324 Poplar Level Road, Louisville",
+      "category": "storage",
+      "area": "4324 Poplar Level Road, Louisville (40213)",
+      "address": "4324 Poplar Level Road, Louisville, KY 40213",
+      "phone": "502-694-7285",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/1343.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/1343.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/1343.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 3120 Breckenridge Lane, Louisville",
+      "category": "storage",
+      "area": "3120 Breckenridge Lane, Louisville (40220)",
+      "address": "3120 Breckenridge Lane, Louisville, KY 40220",
+      "phone": "502-694-5598",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/1481.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/1481.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/1481.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 1405 Bunton Road, Louisville",
+      "category": "storage",
+      "area": "1405 Bunton Road, Louisville (40213)",
+      "address": "1405 Bunton Road, Louisville, KY 40213",
+      "phone": "502-694-7151",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/1484.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/1484.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/1484.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 5550 Greenbelt Hwy, Louisville",
+      "category": "storage",
+      "area": "5550 Greenbelt Hwy, Louisville (40216)",
+      "address": "5550 Greenbelt Hwy, Louisville, KY 40216",
+      "phone": "502-632-7369",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/2581.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/2581.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/2581.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 6713 Strawberry Lane, Louisville",
+      "category": "storage",
+      "area": "6713 Strawberry Lane, Louisville (40214)",
+      "address": "6713 Strawberry Lane, Louisville, KY 40214",
+      "phone": "502-632-7380",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/2583.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/2583.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/2583.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 7818 Saint Andrews Church Rd, Louisville",
+      "category": "storage",
+      "area": "7818 Saint Andrews Church Rd, Louisville (40214)",
+      "address": "7818 Saint Andrews Church Rd, Louisville, KY 40214",
+      "phone": "502-496-1446",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/2643.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/2643.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/2643.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 3818 Bardstown Rd, Louisville",
+      "category": "storage",
+      "area": "3818 Bardstown Rd, Louisville (40218)",
+      "address": "3818 Bardstown Rd, Louisville, KY 40218",
+      "phone": "502-309-3603",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/5233.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/5233.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/5233.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Public Storage — 6651 Paramount Park Dr, Louisville",
+      "category": "storage",
+      "area": "6651 Paramount Park Dr, Louisville (40213)",
+      "address": "6651 Paramount Park Dr, Louisville, KY 40213",
+      "phone": "502-977-5475",
+      "website": "https://www.publicstorage.com/self-storage-ky-louisville/6037.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ky-louisville/6037.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-28).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville/6037.html"
+        },
+        {
+          "label": "Public Storage Louisville page",
+          "url": "https://www.publicstorage.com/self-storage-ky-louisville"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
