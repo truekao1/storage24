@@ -1,0 +1,592 @@
+{
+  "slug": "va-richmond",
+  "city": "Richmond",
+  "citySlug": "richmond",
+  "state": "VA",
+  "stateName": "Virginia",
+  "focus": "Richmond area: 10 Public Storage facilities in Richmond, Mechanicsville and North Chesterfield shown on Public Storage’s Richmond page",
+  "lastUpdated": "2026-12-29",
+  "intro": "These Richmond-area listings were checked on operator-owned facility pages on December 29, 2026. They are 10 Public Storage facilities in Richmond, Mechanicsville and North Chesterfield shown on Public Storage’s Richmond page: 1717 Bloom Lane, 5440 Midlothian Tpke, 4805 Jefferson Davis Highway, 7625 Staples Mill Road, 8701 Staples Mill Rd, 7020 Route 1, 10110 Midlothian Tpke, 8016 Rutland Center Blvd in Mechanicsville, 9285 Old Cool Springs Rd in Mechanicsville and 10755 Midlothian Tpke in North Chesterfield. 7 list Climate Control Storage among their features: 7625 Staples Mill Road, 8701 Staples Mill Rd, 7020 Route 1, 10110 Midlothian Tpke, 8016 Rutland Center Blvd, 9285 Old Cool Springs Rd and 10755 Midlothian Tpke. A “24/7 Access Available” badge is noted on the relevant listings but is not treated as 24-hour access when the published hours table is shorter. Other Richmond-area facilities and other operators such as Extra Space Storage, CubeSmart and independents were not included. Unit prices change daily, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 1717 Bloom Lane, Richmond",
+      "category": "storage",
+      "area": "1717 Bloom Lane, Richmond (23223)",
+      "address": "1717 Bloom Lane, Richmond, VA 23223",
+      "phone": "804-767-6836",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/975.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/975.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/975.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 5440 Midlothian Tpke, Richmond",
+      "category": "storage",
+      "area": "5440 Midlothian Tpke, Richmond (23225)",
+      "address": "5440 Midlothian Tpke, Richmond, VA 23225",
+      "phone": "804-554-3678",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/995.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/995.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/995.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 4805 Jefferson Davis Highway, Richmond",
+      "category": "storage",
+      "area": "4805 Jefferson Davis Highway, Richmond (23234)",
+      "address": "4805 Jefferson Davis Highway, Richmond, VA 23234",
+      "phone": "804-554-3607",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/1021.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/1021.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/1021.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 7625 Staples Mill Road, Richmond",
+      "category": "storage",
+      "area": "7625 Staples Mill Road, Richmond (23228)",
+      "address": "7625 Staples Mill Road, Richmond, VA 23228",
+      "phone": "804-554-3944",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/1901.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/1901.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/1901.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 8701 Staples Mill Rd, Richmond",
+      "category": "storage",
+      "area": "8701 Staples Mill Rd, Richmond (23228)",
+      "address": "8701 Staples Mill Rd, Richmond, VA 23228",
+      "phone": "804-204-6328",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/5294.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/5294.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/5294.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 7020 Route 1, Richmond",
+      "category": "storage",
+      "area": "7020 Route 1, Richmond (23237)",
+      "address": "7020 Route 1, Richmond, VA 23237",
+      "phone": "804-554-5986",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/1822.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/1822.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/1822.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 10110 Midlothian Tpke, Richmond",
+      "category": "storage",
+      "area": "10110 Midlothian Tpke, Richmond (23235)",
+      "address": "10110 Midlothian Tpke, Richmond, VA 23235",
+      "phone": "804-767-6838",
+      "website": "https://www.publicstorage.com/self-storage-va-richmond/1806.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-richmond/1806.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond/1806.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 8016 Rutland Center Blvd, Mechanicsville",
+      "category": "storage",
+      "area": "8016 Rutland Center Blvd, Mechanicsville (23116)",
+      "address": "8016 Rutland Center Blvd, Mechanicsville, VA 23116",
+      "phone": "804-729-8418",
+      "website": "https://www.publicstorage.com/self-storage-va-mechanicsville/5583.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-mechanicsville/5583.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-mechanicsville/5583.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 9285 Old Cool Springs Rd, Mechanicsville",
+      "category": "storage",
+      "area": "9285 Old Cool Springs Rd, Mechanicsville (23116)",
+      "address": "9285 Old Cool Springs Rd, Mechanicsville, VA 23116",
+      "phone": "804-723-0043",
+      "website": "https://www.publicstorage.com/self-storage-va-mechanicsville/6521.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-mechanicsville/6521.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of Mon–Fri 9:30 AM – 6:00 PM; Sat–Sun 9:30 AM – 5:00 PM."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-mechanicsville/6521.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Public Storage — 10755 Midlothian Tpke, North Chesterfield",
+      "category": "storage",
+      "area": "10755 Midlothian Tpke, North Chesterfield (23235)",
+      "address": "10755 Midlothian Tpke, North Chesterfield, VA 23235",
+      "phone": "804-204-6329",
+      "website": "https://www.publicstorage.com/self-storage-va-north-chesterfield/5295.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-va-north-chesterfield/5295.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-va-north-chesterfield/5295.html"
+        },
+        {
+          "label": "Public Storage Richmond page",
+          "url": "https://www.publicstorage.com/self-storage-va-richmond"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
