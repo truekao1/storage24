@@ -1,0 +1,592 @@
+{
+  "slug": "tn-memphis",
+  "city": "Memphis",
+  "citySlug": "memphis",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "focus": "Memphis: 10 Public Storage facilities shown on Public Storage’s Memphis page",
+  "lastUpdated": "2026-12-30",
+  "intro": "These Memphis listings are 10 Public Storage facilities in Memphis, Tennessee, checked on each operator-owned facility page on December 30, 2026. 9 list Climate Control Storage among their features: 390 S Front Street, 3891 Thomas St, 4409 Summer Ave, 4910 Poplar Ave, 4875 Stage Rd, 2878 Covington Pike, 4500 Winchester Road, 2130 Sycamore View Road and 4720 Getwell Rd. A “24/7 Access Available” badge is noted on the relevant listings but is not treated as 24-hour access when the published hours table is shorter. This selection does not cover every Memphis-area facility; other operators such as Extra Space Storage, CubeSmart and independents were not included. Unit prices change, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Public Storage — 390 S Front Street, Memphis",
+      "category": "storage",
+      "area": "390 S Front Street, Memphis (38103)",
+      "address": "390 S Front Street, Memphis, TN 38103",
+      "phone": "901-305-8684",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/2131.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/2131.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Small, Medium & Large Storage Units, Indoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/2131.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 3891 Thomas St, Memphis",
+      "category": "storage",
+      "area": "3891 Thomas St, Memphis (38127)",
+      "address": "3891 Thomas St, Memphis, TN 38127",
+      "phone": "901-686-6824",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/5951.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/5951.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/5951.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 3969 N Watkins St, Memphis",
+      "category": "storage",
+      "area": "3969 N Watkins St, Memphis (38127)",
+      "address": "3969 N Watkins St, Memphis, TN 38127",
+      "phone": "901-686-6491",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/5947.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/5947.html",
+      "accessHours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 6:00 PM",
+        "sunday": "6:00 AM – 6:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 6:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 6:00 PM",
+        "sunday": "6:00 AM – 6:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 6:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 6:00 PM",
+        "tuesday": "6:00 AM – 6:00 PM",
+        "wednesday": "6:00 AM – 6:00 PM",
+        "thursday": "6:00 AM – 6:00 PM",
+        "friday": "6:00 AM – 6:00 PM",
+        "saturday": "6:00 AM – 6:00 PM",
+        "sunday": "6:00 AM – 6:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/5947.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 4409 Summer Ave, Memphis",
+      "category": "storage",
+      "area": "4409 Summer Ave, Memphis (38122)",
+      "address": "4409 Summer Ave, Memphis, TN 38122",
+      "phone": "901-302-9728",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/572.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/572.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/572.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 4910 Poplar Ave, Memphis",
+      "category": "storage",
+      "area": "4910 Poplar Ave, Memphis (38117)",
+      "address": "4910 Poplar Ave, Memphis, TN 38117",
+      "phone": "901-730-4018",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/592.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/592.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/592.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 4875 Stage Rd, Memphis",
+      "category": "storage",
+      "area": "4875 Stage Rd, Memphis (38128)",
+      "address": "4875 Stage Rd, Memphis, TN 38128",
+      "phone": "662-662-7804",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/6492.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/6492.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/6492.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 2878 Covington Pike, Memphis",
+      "category": "storage",
+      "area": "2878 Covington Pike, Memphis (38128)",
+      "address": "2878 Covington Pike, Memphis, TN 38128",
+      "phone": "901-302-9731",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/579.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/579.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/579.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 4500 Winchester Road, Memphis",
+      "category": "storage",
+      "area": "4500 Winchester Road, Memphis (38118)",
+      "address": "4500 Winchester Road, Memphis, TN 38118",
+      "phone": "901-305-8680",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/2128.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/2128.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Boat Storage, Car Storage, RV Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/2128.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 2130 Sycamore View Road, Memphis",
+      "category": "storage",
+      "area": "2130 Sycamore View Road, Memphis (38134)",
+      "address": "2130 Sycamore View Road, Memphis, TN 38134",
+      "phone": "901-305-8682",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/2129.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/2129.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/2129.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Public Storage — 4720 Getwell Rd, Memphis",
+      "category": "storage",
+      "area": "4720 Getwell Rd, Memphis (38118)",
+      "address": "4720 Getwell Rd, Memphis, TN 38118",
+      "phone": "901-506-1787",
+      "website": "https://www.publicstorage.com/self-storage-tn-memphis/5952.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-tn-memphis/5952.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table lists “Access Hours” of 6:00 AM – 10:00 PM daily. It also displays a “24/7 Access Available” badge, so confirm extended-access terms with the facility; we do not flag it as 24-hour access because the published hours table is shorter."
+      },
+      "officeHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page’s hours table publishes “Office Hours” of 6:00 AM – 10:00 PM daily."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page lists climate-controlled storage among its features and says rentals are month to month. Features listed: Climate Control Storage, Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site, 24/7 Access Available.",
+      "feeNotes": "The facility page says all new rentals are subject to a one-time $29 admin fee (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis/5952.html"
+        },
+        {
+          "label": "Public Storage Memphis page",
+          "url": "https://www.publicstorage.com/self-storage-tn-memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
