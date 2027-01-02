@@ -1,0 +1,552 @@
+{
+  "slug": "ca-fresno",
+  "city": "Fresno",
+  "citySlug": "fresno",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Fresno: 10 self-storage facilities on operator-owned pages",
+  "lastUpdated": "2027-01-01",
+  "intro": "These Fresno listings are 10 self-storage facilities in Fresno, California, operated by Security Public Storage, Public Storage, CubeSmart, Shield Storage (Pacific Storage), Storage King USA, StorQuest and U-Haul. Each was checked on its operator-owned facility page on January 1, 2027. 2 list climate control among their amenities: 4201 W San Jose Ave and 5365 N Island Waterpark Dr. Storage King USA on Weber Ave says all of its units are non-climate controlled. This selection does not cover every Fresno-area facility. Unit prices change, so we link to each facility page instead of copying rates.",
+  "listings": [
+    {
+      "name": "Security Public Storage — 2455 N Marks Ave, Fresno",
+      "category": "storage",
+      "area": "2455 N Marks Ave, Fresno (93722)",
+      "address": "2455 N Marks Ave, Fresno, CA 93722",
+      "phone": "(559) 242-1515",
+      "website": "https://www.securitypublicstorage.com/locations/fresno-marks-ave",
+      "bookingUrl": "https://www.securitypublicstorage.com/locations/fresno-marks-ave",
+      "accessHours": {
+        "monday": "6:00 AM - 8:00 PM",
+        "tuesday": "6:00 AM - 8:00 PM",
+        "wednesday": "6:00 AM - 8:00 PM",
+        "thursday": "6:00 AM - 8:00 PM",
+        "friday": "6:00 AM - 8:00 PM",
+        "saturday": "6:00 AM - 8:00 PM",
+        "sunday": "6:00 AM - 8:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM - 8:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:30 AM - 6:00 PM",
+        "tuesday": "9:30 AM - 6:00 PM",
+        "wednesday": "9:30 AM - 6:00 PM",
+        "thursday": "9:30 AM - 6:00 PM",
+        "friday": "9:30 AM - 6:00 PM",
+        "saturday": "9:30 AM - 6:00 PM",
+        "sunday": "10:00 AM - 4:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Sat 9:30 AM - 6:00 PM; Sun 10:00 AM - 4:00 PM."
+      },
+      "hours": {
+        "monday": "6:00 AM - 8:00 PM",
+        "tuesday": "6:00 AM - 8:00 PM",
+        "wednesday": "6:00 AM - 8:00 PM",
+        "thursday": "6:00 AM - 8:00 PM",
+        "friday": "6:00 AM - 8:00 PM",
+        "saturday": "6:00 AM - 8:00 PM",
+        "sunday": "6:00 AM - 8:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "This Facility Features: On-site manager, Individually alarmed units, Electronic gate with extended access hours, 24/7 HD video surveillance, Fully enclosed perimeter fencing, All ground-level units, Drive-up storage units, Business storage. The facility’s structured data also lists Month-to-Month Rentals.",
+      "feeNotes": "The facility page says there are no admin fees, deposits, or other hidden fees (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Security Public Storage facility page",
+          "url": "https://www.securitypublicstorage.com/locations/fresno-marks-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Security Public Storage — 4420 N Blackstone Ave, Fresno",
+      "category": "storage",
+      "area": "4420 N Blackstone Ave, Fresno (93726)",
+      "address": "4420 N Blackstone Ave, Fresno, CA 93726",
+      "phone": "(559) 892-0783",
+      "website": "https://www.securitypublicstorage.com/locations/fresno-blackstone-ave",
+      "bookingUrl": "https://www.securitypublicstorage.com/locations/fresno-blackstone-ave",
+      "accessHours": {
+        "monday": "6:00 AM - 10:00 PM",
+        "tuesday": "6:00 AM - 10:00 PM",
+        "wednesday": "6:00 AM - 10:00 PM",
+        "thursday": "6:00 AM - 10:00 PM",
+        "friday": "6:00 AM - 10:00 PM",
+        "saturday": "6:00 AM - 10:00 PM",
+        "sunday": "6:00 AM - 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM - 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "10:00 AM - 6:00 PM",
+        "tuesday": "10:00 AM - 6:00 PM",
+        "wednesday": "10:00 AM - 6:00 PM",
+        "thursday": "10:00 AM - 6:00 PM",
+        "friday": "10:00 AM - 6:00 PM",
+        "saturday": "10:00 AM - 6:00 PM",
+        "sunday": "10:00 AM - 4:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Sat 10:00 AM - 6:00 PM; Sun 10:00 AM - 4:00 PM."
+      },
+      "hours": {
+        "monday": "6:00 AM - 10:00 PM",
+        "tuesday": "6:00 AM - 10:00 PM",
+        "wednesday": "6:00 AM - 10:00 PM",
+        "thursday": "6:00 AM - 10:00 PM",
+        "friday": "6:00 AM - 10:00 PM",
+        "saturday": "6:00 AM - 10:00 PM",
+        "sunday": "6:00 AM - 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "This Facility Features: On-site manager, Individually alarmed units, Electronic gate with extended access hours, 24/7 HD video surveillance, All-night LED exterior & motion-activated halls, Fully enclosed perimeter fencing, Drive-up storage units, Hand trucks and dollies for customer use. The facility’s structured data also lists Month-to-Month Rentals.",
+      "feeNotes": "The facility page says there are no admin fees, deposits, or other hidden fees (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Security Public Storage facility page",
+          "url": "https://www.securitypublicstorage.com/locations/fresno-blackstone-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Security Public Storage — 2633 W Shaw Ave, Fresno",
+      "category": "storage",
+      "area": "2633 W Shaw Ave, Fresno (93711)",
+      "address": "2633 W Shaw Ave, Fresno, CA 93711",
+      "phone": "(559) 943-4785",
+      "website": "https://www.securitypublicstorage.com/locations/fresno-w-shaw-ave",
+      "bookingUrl": "https://www.securitypublicstorage.com/locations/fresno-w-shaw-ave",
+      "accessHours": {
+        "monday": "6:00 AM - 10:00 PM",
+        "tuesday": "6:00 AM - 10:00 PM",
+        "wednesday": "6:00 AM - 10:00 PM",
+        "thursday": "6:00 AM - 10:00 PM",
+        "friday": "6:00 AM - 10:00 PM",
+        "saturday": "6:00 AM - 10:00 PM",
+        "sunday": "6:00 AM - 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM - 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:30 AM - 6:00 PM",
+        "tuesday": "9:30 AM - 6:00 PM",
+        "wednesday": "9:30 AM - 6:00 PM",
+        "thursday": "9:30 AM - 6:00 PM",
+        "friday": "9:30 AM - 6:00 PM",
+        "saturday": "9:30 AM - 6:00 PM",
+        "sunday": "10:00 AM - 4:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Sat 9:30 AM - 6:00 PM; Sun 10:00 AM - 4:00 PM."
+      },
+      "hours": {
+        "monday": "6:00 AM - 10:00 PM",
+        "tuesday": "6:00 AM - 10:00 PM",
+        "wednesday": "6:00 AM - 10:00 PM",
+        "thursday": "6:00 AM - 10:00 PM",
+        "friday": "6:00 AM - 10:00 PM",
+        "saturday": "6:00 AM - 10:00 PM",
+        "sunday": "6:00 AM - 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "This Facility Features: On-site manager, Individually alarmed units, Electronic gate with extended access hours, 24/7 HD video surveillance, All ground-level units, Drive-up storage units, Business storage, U-Haul truck rentals. The facility’s structured data also lists Month-to-Month Rentals.",
+      "feeNotes": "The facility page says there are no admin fees, deposits, or other hidden fees (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Security Public Storage facility page",
+          "url": "https://www.securitypublicstorage.com/locations/fresno-w-shaw-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Public Storage — 5045 N Gates Ave, Fresno",
+      "category": "storage",
+      "area": "5045 N Gates Ave, Fresno (93722)",
+      "address": "5045 N Gates Ave, Fresno, CA 93722",
+      "phone": "559-554-1493",
+      "website": "https://www.publicstorage.com/self-storage-ca-fresno/257.html",
+      "bookingUrl": "https://www.publicstorage.com/self-storage-ca-fresno/257.html",
+      "accessHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "The facility page publishes access hours of Mon–Fri 9:30 AM – 6:00 PM; Sat–Sun 9:30 AM – 5:00 PM."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Fri 9:30 AM – 6:00 PM; Sat–Sun 9:30 AM – 5:00 PM."
+      },
+      "hours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "9:30 AM – 5:00 PM",
+        "sunday": "9:30 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page does not list climate-controlled storage among its features and says rentals are month to month. Features listed: Car Storage, Small, Medium & Large Storage Units, Indoor & Outdoor Storage Units, Property Manager Lives On-site.",
+      "feeNotes": "All new rentals are subject to a one-time $29 admin fee (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Public Storage facility page",
+          "url": "https://www.publicstorage.com/self-storage-ca-fresno/257.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "CubeSmart — 2612 N Clovis Ave, Fresno",
+      "category": "storage",
+      "area": "2612 N Clovis Ave, Fresno (93727)",
+      "address": "2612 N Clovis Ave, Fresno, CA 93727",
+      "phone": "(559) 291-0464",
+      "website": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4599.html",
+      "bookingUrl": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4599.html",
+      "accessHours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "Closed",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "8:30 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "The facility page publishes office hours of Mon 9:30 AM – 6:00 PM; Tue Closed; Wed–Fri 9:30 AM – 6:00 PM; Sat 8:30 AM – 5:00 PM; Sun Closed."
+      },
+      "hours": {
+        "monday": "6:00 AM – 10:00 PM",
+        "tuesday": "6:00 AM – 10:00 PM",
+        "wednesday": "6:00 AM – 10:00 PM",
+        "thursday": "6:00 AM – 10:00 PM",
+        "friday": "6:00 AM – 10:00 PM",
+        "saturday": "6:00 AM – 10:00 PM",
+        "sunday": "6:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Store amenities include remote access from the CubeSmart app, dollies and/or handcarts, parking spaces for boats, month-to-month leases and an on-site manager. The phone number shown is the one listed for current customers.",
+      "feeNotes": "One-time non-refundable admin fee of $29.00; an insurance plan fee may apply (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4599.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "CubeSmart — 1844 S Cherry Ave, Fresno",
+      "category": "storage",
+      "area": "1844 S Cherry Ave, Fresno (93721)",
+      "address": "1844 S Cherry Ave, Fresno, CA 93721",
+      "phone": "(559) 549-0245",
+      "website": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4952.html",
+      "bookingUrl": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4952.html",
+      "accessHours": {
+        "monday": "6:00 AM – 8:00 PM",
+        "tuesday": "6:00 AM – 8:00 PM",
+        "wednesday": "6:00 AM – 8:00 PM",
+        "thursday": "6:00 AM – 8:00 PM",
+        "friday": "6:00 AM – 8:00 PM",
+        "saturday": "6:00 AM – 8:00 PM",
+        "sunday": "6:00 AM – 8:00 PM",
+        "notes": "The facility page publishes access hours of 6:00 AM – 8:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:30 AM – 6:00 PM",
+        "tuesday": "9:30 AM – 6:00 PM",
+        "wednesday": "9:30 AM – 6:00 PM",
+        "thursday": "9:30 AM – 6:00 PM",
+        "friday": "9:30 AM – 6:00 PM",
+        "saturday": "8:30 AM – 5:00 PM",
+        "sunday": "Closed",
+        "notes": "The facility page publishes office hours of Mon–Fri 9:30 AM – 6:00 PM; Sat 8:30 AM – 5:00 PM; Sun Closed."
+      },
+      "hours": {
+        "monday": "6:00 AM – 8:00 PM",
+        "tuesday": "6:00 AM – 8:00 PM",
+        "wednesday": "6:00 AM – 8:00 PM",
+        "thursday": "6:00 AM – 8:00 PM",
+        "friday": "6:00 AM – 8:00 PM",
+        "saturday": "6:00 AM – 8:00 PM",
+        "sunday": "6:00 AM – 8:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "Store amenities include online payment options, remote access from the CubeSmart app and month-to-month leases. The phone number shown is the one listed for current customers.",
+      "feeNotes": "One-time $29 admin fee required (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "CubeSmart facility page",
+          "url": "https://www.cubesmart.com/california-self-storage/fresno-self-storage/4952.html"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Pacific Storage — 4201 W San Jose Ave, Fresno",
+      "category": "storage",
+      "area": "4201 W San Jose Ave, Fresno (93722)",
+      "address": "4201 W San Jose Ave, Fresno, CA 93722",
+      "phone": "(559) 345-9572",
+      "website": "https://www.shieldstorage.com/locations/california/fresno/pacific-storage",
+      "bookingUrl": "https://www.shieldstorage.com/locations/california/fresno/pacific-storage",
+      "accessHours": {
+        "monday": "5:00 AM – 8:00 PM",
+        "tuesday": "5:00 AM – 8:00 PM",
+        "wednesday": "5:00 AM – 8:00 PM",
+        "thursday": "5:00 AM – 8:00 PM",
+        "friday": "5:00 AM – 8:00 PM",
+        "saturday": "5:00 AM – 8:00 PM",
+        "sunday": "5:00 AM – 8:00 PM",
+        "notes": "The facility page publishes access hours of 5:00 AM – 8:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 5:00 PM",
+        "sunday": "Not published",
+        "notes": "The facility page publishes office hours of Mon–Fri 9:00 AM – 6:00 PM; Sat 9:00 AM – 5:00 PM; Sun Not published."
+      },
+      "hours": {
+        "monday": "5:00 AM – 8:00 PM",
+        "tuesday": "5:00 AM – 8:00 PM",
+        "wednesday": "5:00 AM – 8:00 PM",
+        "thursday": "5:00 AM – 8:00 PM",
+        "friday": "5:00 AM – 8:00 PM",
+        "saturday": "5:00 AM – 8:00 PM",
+        "sunday": "5:00 AM – 8:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility page is operated by Shield Storage. Amenities include climate control, drive-up access, fenced and gated storage, and RV, car and boat parking. The page says leases run month to month.",
+      "feeNotes": "All rentals are subject to a one-time admin fee of $25 (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Pacific Storage facility page",
+          "url": "https://www.shieldstorage.com/locations/california/fresno/pacific-storage"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Storage King USA — 5090 N. Weber Ave, Fresno",
+      "category": "storage",
+      "area": "5090 N. Weber Ave, Fresno (93722)",
+      "address": "5090 N. Weber Ave, Fresno, CA 93722",
+      "phone": "(559) 549-5383",
+      "website": "https://www.storagekingusa.com/locations/california/fresno/storage-king-usa-fresno-ca/",
+      "bookingUrl": "https://www.storagekingusa.com/locations/california/fresno/storage-king-usa-fresno-ca/",
+      "accessHours": {
+        "monday": "7:00 AM – 7:00 PM",
+        "tuesday": "7:00 AM – 7:00 PM",
+        "wednesday": "7:00 AM – 7:00 PM",
+        "thursday": "7:00 AM – 7:00 PM",
+        "friday": "7:00 AM – 7:00 PM",
+        "saturday": "7:00 AM – 7:00 PM",
+        "sunday": "7:00 AM – 7:00 PM",
+        "notes": "The facility page publishes access hours of 7:00 AM – 7:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "Closed",
+        "tuesday": "9:00 AM – 5:30 PM",
+        "wednesday": "9:00 AM – 5:30 PM",
+        "thursday": "9:00 AM – 5:30 PM",
+        "friday": "9:00 AM – 5:30 PM",
+        "saturday": "9:00 AM – 5:30 PM",
+        "sunday": "Closed",
+        "notes": "The facility page publishes office hours of Mon Closed; Tue–Sat 9:00 AM – 5:30 PM; Sun Closed."
+      },
+      "hours": {
+        "monday": "7:00 AM – 7:00 PM",
+        "tuesday": "7:00 AM – 7:00 PM",
+        "wednesday": "7:00 AM – 7:00 PM",
+        "thursday": "7:00 AM – 7:00 PM",
+        "friday": "7:00 AM – 7:00 PM",
+        "saturday": "7:00 AM – 7:00 PM",
+        "sunday": "7:00 AM – 7:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": false,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "The facility FAQ says every unit at Storage King USA – Weber Ave is non-climate controlled.",
+      "feeNotes": "One-time admin fee: $29 (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "Storage King USA facility page",
+          "url": "https://www.storagekingusa.com/locations/california/fresno/storage-king-usa-fresno-ca/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "StorQuest — 5365 N Island Waterpark Dr, Fresno",
+      "category": "storage",
+      "area": "5365 N Island Waterpark Dr, Fresno (93722)",
+      "address": "5365 N Island Waterpark Dr, Fresno, CA 93722",
+      "phone": "(559) 234-2093",
+      "website": "https://www.storquest.com/self-storage/ca/fresno/5365-n-island-waterpark-drive",
+      "bookingUrl": "https://www.storquest.com/self-storage/ca/fresno/5365-n-island-waterpark-drive",
+      "accessHours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 6:00 PM",
+        "sunday": "10:00 AM – 5:00 PM",
+        "notes": "The facility page publishes access hours of Mon–Sat 9:00 AM – 6:00 PM; Sun 10:00 AM – 5:00 PM. The facility page says “Extended Access Hours Available. See Manager for Details.”"
+      },
+      "officeHours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 6:00 PM",
+        "sunday": "10:00 AM – 5:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Sat 9:00 AM – 6:00 PM; Sun 10:00 AM – 5:00 PM."
+      },
+      "hours": {
+        "monday": "9:00 AM – 6:00 PM",
+        "tuesday": "9:00 AM – 6:00 PM",
+        "wednesday": "9:00 AM – 6:00 PM",
+        "thursday": "9:00 AM – 6:00 PM",
+        "friday": "9:00 AM – 6:00 PM",
+        "saturday": "9:00 AM – 6:00 PM",
+        "sunday": "10:00 AM – 5:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": true,
+        "monthToMonth": false,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": true
+      },
+      "visitNotes": "Amenities include ground-level access, drive-up access, vehicle parking and climate-controlled storage.",
+      "feeNotes": "A one-time $29 admin fee applies for new account setup (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "StorQuest facility page",
+          "url": "https://www.storquest.com/self-storage/ca/fresno/5365-n-island-waterpark-drive"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "U-Haul — 749 N Blackstone Av, Fresno",
+      "category": "storage",
+      "area": "749 N Blackstone Av, Fresno (93701)",
+      "address": "749 N Blackstone Av, Fresno, CA 93701",
+      "phone": "(559) 487-1700",
+      "website": "https://www.uhaul.com/Locations/Self-Storage-near-Fresno-CA-93701/709055/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Self-Storage-near-Fresno-CA-93701/709055/",
+      "accessHours": {
+        "monday": "5:00 AM – 10:00 PM",
+        "tuesday": "5:00 AM – 10:00 PM",
+        "wednesday": "5:00 AM – 10:00 PM",
+        "thursday": "5:00 AM – 10:00 PM",
+        "friday": "5:00 AM – 10:00 PM",
+        "saturday": "5:00 AM – 10:00 PM",
+        "sunday": "5:00 AM – 10:00 PM",
+        "notes": "The facility page publishes access hours of 5:00 AM – 10:00 PM daily."
+      },
+      "officeHours": {
+        "monday": "7:00 AM – 7:00 PM",
+        "tuesday": "7:00 AM – 7:00 PM",
+        "wednesday": "7:00 AM – 7:00 PM",
+        "thursday": "7:00 AM – 7:00 PM",
+        "friday": "7:00 AM – 8:00 PM",
+        "saturday": "7:00 AM – 7:00 PM",
+        "sunday": "9:00 AM – 5:00 PM",
+        "notes": "The facility page publishes office hours of Mon–Thu 7:00 AM – 7:00 PM; Fri 7:00 AM – 8:00 PM; Sat 7:00 AM – 7:00 PM; Sun 9:00 AM – 5:00 PM. The page also lists special operating hours for 1/1/2027: 9:00 AM – 8:00 PM."
+      },
+      "hours": {
+        "monday": "5:00 AM – 10:00 PM",
+        "tuesday": "5:00 AM – 10:00 PM",
+        "wednesday": "5:00 AM – 10:00 PM",
+        "thursday": "5:00 AM – 10:00 PM",
+        "friday": "5:00 AM – 10:00 PM",
+        "saturday": "5:00 AM – 10:00 PM",
+        "sunday": "5:00 AM – 10:00 PM"
+      },
+      "flags": {
+        "open24Hours": false,
+        "climateControl": false,
+        "monthToMonth": true,
+        "deliveriesAccepted": false,
+        "extendedAccessOnRequest": false
+      },
+      "visitNotes": "U-Haul Moving & Storage of Mid City lists indoor storage, drive-up loading and unloading, package signing and receiving, and 24-hour video monitoring. Its storage benefits include “Pay Month to Month.”",
+      "feeNotes": "No deposit required and $0.00 admin fee (as listed on 2027-01-01).",
+      "sources": [
+        {
+          "label": "U-Haul facility page",
+          "url": "https://www.uhaul.com/Locations/Self-Storage-near-Fresno-CA-93701/709055/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
